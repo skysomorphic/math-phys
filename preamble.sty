@@ -31,6 +31,11 @@
 
 \usepackage{accents} % also fixes double superscripts
 
+\usepackage{cancel}
+
+\usepackage{tikz}
+\usepackage{quiver} % yummy diagrams
+
 \usepackage{parskip}
 
 % Source - https://tex.stackexchange.com/a/451089
@@ -55,9 +60,21 @@
 \begin{proof}[\textbf{\textit{#1}}]}{
 \end{proof}}
 
-\newenvironment{pf}{
-\begin{proof}}{
-\end{proof}}
+\newtheoremstyle{proof} % patch proof
+{\topsep}               % Space above
+{\topsep}               % Space below
+{\normalfont}           % Body font
+{0pt}                   % Indent
+{\itshape}              % Head font
+{.}                     % Punctuation
+{5pt plus 1pt minus 1pt}% Headspace (works natively here!)
+{}                      % Head spec
+
+\theoremstyle{proof}
+\newtheorem*{pf}{Proof}
+
+\AddToHook{env/pf/begin}{\pushQED{\qed}}
+\AddToHook{env/pf/end}{\popQED}
 
 \theoremstyle{plain} % bold title, italic bodies
 \newtheorem{thm}{Theorem}
@@ -70,13 +87,16 @@
 
 \theoremstyle{definition} % bold title, roman body
 \newtheorem{defn}[thm]{Definition}
-\newtheorem{ex}{Example}[thm]
+\newtheorem{eg}[cor]{Example}
+\newtheorem{noneg}[cor]{Non-example}
+\newtheorem*{upshot}{Upshot}
+\newtheorem*{ex}{Exercise}
+\newtheorem*{q}{Question}
 
 \theoremstyle{remark} % italic title, roman body
 \newtheorem*{remark}{Remark}
 \newtheorem*{notation}{Notation}
 \newtheorem*{note}{Note}
-\newtheorem*{exercise}{Exercise}
 
 % shortcuts
 \newcommand{\ndiv}{\not\hspace{2.5pt}\mid}
@@ -93,3 +113,14 @@
 % mathrm operators
 \DeclareMathOperator{\opspan}{span}
 \DeclareMathOperator{\opchar}{char}
+\DeclareMathOperator{\opnull}{null}
+\DeclareMathOperator{\rank}{rank}
+\DeclareMathOperator{\im}{im}
+\DeclareMathOperator{\proj}{proj}
+\DeclareMathOperator{\id}{id} % identity function
+\DeclareMathOperator{\st}{st} % standard basis
+\DeclareMathOperator{\RREF}{RREF}
+\DeclareMathOperator{\tr}{tr}
+
+% groups
+\DeclareMathOperator{\GL}{GL}

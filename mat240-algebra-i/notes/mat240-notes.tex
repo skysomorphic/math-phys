@@ -19,8 +19,10 @@
 
 \tableofcontents
 
+\newpage
 \section*{Preface}
-\lecdate{Lec 1 09-08 Tuesday}
+\addcontentsline{toc}{section}{Preface}
+\lecdate{Lec 1 Tuesday 2026-09-08}
 \textbf{NO LATES WILL BE ACCEPTED}
 
 ``work hard on your assignments''
@@ -39,17 +41,18 @@
 
 lec (tue, thu) $\to$ pset drops (fri) $\to$ tut (following thu) $\to$ pset due (sun 8pm)
 
+\newpage
 \section{Basics}
 \subsection{Sets}
-\lecdate{Lec 1 09-08 Tuesday}
+\lecdate{Lec 1 Tuesday 2026-09-08}
 
 \begin{defn}
     A set is a collection of elements. An element $x$ is in the set $S$, we write $x \in S$. If the element $x$ is not in the set $S$, we write $x \not\in S$.
 \end{defn}
 
-\begin{ex}
+\begin{eg}
     Let $P = \{x : x \text{ is a prime number}\}$.
-\end{ex}
+\end{eg}
 \begin{defn}
     Two sets $S$ and $T$ are equal if they contain the same elements. In that case we write $S = T$.
 \end{defn}
@@ -75,11 +78,11 @@ A set can be defined either by listing the elements in the set, or by giving a c
         \item $S \cap T = \set{x : x \in S \text{ and } T }$ is called the intersection of $S$ and $T$.
     \end{itemize}
 \end{defn}
-\begin{ex}
+\begin{eg}
     Let $\mathbb{N} = {x \in \mathbb{Z} : x > 0} = \set{1, 2, 3, 4, \dots}$ be the set of natural numbers, and let $-\mathbb{N} = \set{x \in \mathbb{Z} : x < 0}$ be the set of negative integers. Then
     - $\mathbb{N} \cup -\mathbb{N} = {x \in \mathbb{Z} : \not  x= 0}$.
     - $\mathbb{N}\cap \mathbb{N} = \varnothing$
-\end{ex}
+\end{eg}
 
 \begin{defn}
     Let $S_{1}, \dots, S_{k}$ sets. Then, \[
@@ -126,9 +129,9 @@ In that case, we say that
 \begin{defn}
     If f is both injective and surjective, we say $f$ is \textbf{bijective}, or a \textbf{bijection}.
 \end{defn}
-\begin{ex}
+\begin{eg}
     Let $f: \mathbb{Z} \to \mathbb{N}$ be defined by $f(x) = |x| + 1$. Then $f$ is surjective but not injective.
-\end{ex}
+\end{eg}
 
 \begin{defn}
     If $f: S \to T$ and $U \subseteq S$, then the restriction of $f$ to $U$, denoted $f\rvert_{U}$, is defined by $f\rvert_{U}(x) = f (x)$ for all $x \in U$.
@@ -143,7 +146,7 @@ In that case, we say that
 \end{defn}
 
 \subsection{Fields}
-\lecdate{Lec 2 09-10 Thursday}
+\lecdate{Lec 2 Thursday 2026-09-10}
 
 \begin{defn}
     A \textbf{field} $F$ is a set with 2 operations, \textbf{note that these operations are closed}:
@@ -160,14 +163,14 @@ In that case, we say that
         \item[(F5)] ${}\forall a,b,c \in F{}$, then ${}a \cdot (b + c) = a \cdot b + a\cdot c{}$. (\textbf{distributivity of ${}\cdot{}$ over ${}+{}$})
     \end{itemize}
 \end{defn}
-\begin{ex}
+\begin{eg}
     Some fields:
     \begin{itemize}
         \item $(\RR, +, \cdot)$
         \item $(\QQ, +, \cdot)$
         \item $(\ZZ_{2} = \{ 0,1 \}, +, \cdot)$
     \end{itemize}
-\end{ex}
+\end{eg}
 
 [!NOTE] memorize these axioms
 
@@ -205,9 +208,9 @@ In that case, we say that
             Elements of ${}\mathbb{C}{}$ are called the \textbf{complex numbers}, elements of the form ${}0 + bi{}$ are called the \textbf{imaginary numbers}.
     \end{itemize}
 \end{defn}
-\begin{ex}
+\begin{eg}
     ${}\mathbb{Q} \subset \mathbb{R} \subset \mathbb{C}{}$, naturally since ${}\mathbb{R}{}$ is just all the elements of the form ${}a + bi{}$.
-\end{ex}
+\end{eg}
 
 \begin{defn}
     Any complex number ${}z = a+bi{}$:
@@ -225,8 +228,7 @@ In that case, we say that
 \end{pf}
 
 \subsection{Equivalence relations}
-\lecdate{Lec 3 09-15 Tuesday}
-
+\lecdate{Lec 3 Tuesday 2026-09-15}
 [!quote] ``I as an algebraist think they are the most important concept in algebra.''
 
 \begin{defn}
@@ -241,9 +243,9 @@ In that case, we say that
         \item ${}s\sim t{}$ and ${}t \sim u \implies s\sim u{}$ (**transitivity**)
     \end{itemize}
 \end{defn}
-\begin{exercise} Consider $w \in W$, the set of all english words. What equivalence classes exist on $W$?
-\end{exercise}
-\begin{ex} Some provided by people:
+\begin{ex} Consider $w \in W$, the set of all english words. What equivalence classes exist on $W$?
+\end{ex}
+\begin{eg} Some provided by people:
     \begin{itemize}
         \item ${}w_{1} \sim w_{2}{}$, if they start with the same letter
         \item ${}w_{1} \sim w_{2}{}$, if they start with the same number of characters
@@ -251,7 +253,7 @@ In that case, we say that
             - **for any set you get for free a equivalence relation (equality)!**
             - and also a trivial equivalence relation ${}s \sim_{tr} t, \forall s,t\in S{}$
     \end{itemize}
-\end{ex}
+\end{eg}
 
 \begin{defn}
     If ${}(S, \sim){}$ is a set equipped with a equivalence relation, and ${}t\in S{}$. Let **equivalence class** ${}C_{t} = \{ s\in S: s \sim t \}{}$.
@@ -267,7 +269,7 @@ In that case, we say that
 \end{thm}
 
 \subsection{Modular arithmetic}
-\lecdate{Lec 3 09-15 Tuesday}
+\lecdate{Lec 3 Tuesday 2026-09-15}
 
 \begin{defn}
     Let ${}m\in \mathbb{N}{}$, and ${}a,b \in \mathbb{Z}{}$. We say that ${}a{}$ is congruent to ${} b{}$ mod ${}m{}$ denoted, \[
@@ -275,18 +277,18 @@ In that case, we say that
     \]
     if ${}m \mid b-a{}$.
 \end{defn}
-\begin{ex} The following are true:
+\begin{eg} The following are true:
     \begin{itemize}
         \item ${}11 \equiv 18 \mod 7{}$
         \item ${}0 \equiv 7 \mod 7{}$
     \end{itemize}
-\end{ex}
-\begin{exercise}
+\end{eg}
+\begin{ex}
     What $m$ makes ${}3 \equiv 45 \pmod{m}{}$ true?
     \begin{itemize}
         \item ${}m = 1, 2,3,6,7,14,21,42{}$
     \end{itemize}
-\end{exercise}
+\end{ex}
 
 \begin{lm}\label{lm:1}
     Let ${}m\in \mathbb{N}{}$, and ${}a,b \in \mathbb{Z}{}$. Then, ${}a \equiv b \mod m{}$ if and only if there exists ${}k \in \mathbb{Z}{}$ s.t. ${}a=b+km{}$.
@@ -365,7 +367,7 @@ We call ${}\{0, \dots, m-1 \}{}$ the **standard representatives** of their respe
 \end{pf}
 
 \subsection{Finite fields on $\ZZ / m \ZZ$}
-\lecdate{Lec 4 09-17 Thursday}
+\lecdate{Lec 4 Thursday 2026-09-17}
 
 FILL IN FROM NOTES
 
@@ -404,9 +406,10 @@ Check this as an exercise! This is also called Euclid's lemma.
     First, check the field axioms, with (F4) holding for addition.
 \end{pf}
 
+\newpage
 \section{Vector spaces}
 \subsection{Vector spaces and their properties}
-\lecdate{Lec 5 09-22 Tuesday}
+\lecdate{Lec 5 Tuesday 2026-09-22}
 
 Review of vectors from HS, check notes pdf.
 
@@ -434,7 +437,7 @@ Review of vectors from HS, check notes pdf.
 \begin{remark}
     A vector space \textit{need not} have multiplication defined on vectors!
 \end{remark}
-\begin{ex} Some vector spaces include:
+\begin{eg} Some vector spaces include:
     \begin{itemize}
         \item Every field is a vector space over itself. (pretty trivial)
         \item $F^n = \{ (a_{1},a_{2},\dots,a_{n}) \mid a_{i} \in F \}$ for any field $F$ is a vector space over $F$.
@@ -447,7 +450,7 @@ Review of vectors from HS, check notes pdf.
                 (af)(s) = a \cdot f(s)
             \end{gather*}
     \end{itemize}
-\end{ex}
+\end{eg}
 
 \begin{thm}[Simple properties of vector spaces]
     Let $V$ be a vector space over $F$, $v,x,y,z \in V$, and $a \in F$. Then
@@ -484,7 +487,7 @@ Review of vectors from HS, check notes pdf.
 \begin{pf}
     SEE PDF
 \end{pf}
-\begin{ex}
+\begin{eg}
     Consider the vector space $\RR^3 = \{ (a,b,c) \mid a,b,c \in \RR \}$ over $\RR$.
     \begin{itemize}
         \item $\RR^3$ is a subspace of itself. (trivial)
@@ -492,7 +495,7 @@ Review of vectors from HS, check notes pdf.
         \item $W_{2} = \{ (a,b,c) \mid 71a-22b+7c = 0 \}$ is a subspace. ($\cong\RR$)
         \item $W_{3} = \{ (a,b,c) \mid a+b=-c^{2} \}$ is NOT a subspace. ($v = (-2,-2,-2) \in W_{3}$ but $2v = (-4,-4,-4) \not\in W_{3}$.)
     \end{itemize}
-\end{ex}
+\end{eg}
 
 \begin{thm}
     Let $V$ be a vector space and $W_{1}$ and $W_{2}$ be subspaces of $V$. Then, $W_{1} \cap W_{2}$ is also a subspace.
@@ -507,7 +510,7 @@ Review of vectors from HS, check notes pdf.
 \end{pf}
 
 \subsection{Linear combination and span}
-\lecdate{Lec 6 09-24 Thursday}
+\lecdate{Lec 6 Thursday 2026-09-24}
 
 \begin{defn}
     Let $V$ be a vector space, and $S$ be nonempty subset of $V$. We say $v \in V$ is a \textbf{linear combination} of $s \in S$ if there exists $u_{1}, u_{2}, \dots, u_{n} \in S$ and $a_{1}, a_{2}, \dots, a_{n} \in F$ s.t. \[
@@ -515,16 +518,16 @@ Review of vectors from HS, check notes pdf.
     \]
     We call $a_{i}$ \textbf{coefficients}.
 \end{defn}
-\begin{ex}\label{ex:0lincomb}
+\begin{eg}\label{ex:0lincomb}
     $0$ is always a linear combination of any set of vectors.
-\end{ex}
-\begin{ex}
+\end{eg}
+\begin{eg}
     Consider the vector space of polynomials $P(\QQ)$ over $\QQ$. $3x^{2} + 1$ is a linear combination of $x^{2}$ and $1$, or even $-7x^{2} + 1$ and $4x^{2} + 2$. (The reader may check the latter as an exercise.)
-\end{ex}
+\end{eg}
 \begin{remark}
     Many applications of linear algebra have to do with representations of linear combinations, see urban planning example in pdf.
 \end{remark}
-\begin{exercise}
+\begin{ex}
     Draw the linear combinations of:
     \begin{enumerate}[label=(\roman*)]
         \item $(1,1)$ in $\RR^2$
@@ -532,7 +535,7 @@ Review of vectors from HS, check notes pdf.
         \item $(1,0,1)$, $(2,0,2)$, and $(0,0,1)$ in $\RR^3$
             INSERT IMAGE
     \end{enumerate}
-\end{exercise}
+\end{ex}
 
 \begin{defn}
     Let $S$ be a nonempty subset of vector space $V$. The \textbf{span} of $S$ is the set of linear combinations of $S$, denoted $\opspan(S)$. By definition, $\opspan(\varnothing) =  \{ 0 \}$.
@@ -551,6 +554,1459 @@ Review of vectors from HS, check notes pdf.
     For every $s \in S$, $s$ can be written as a linear combination of itself by $1 \cdot s = s$, so it is in $\opspan(S) = W$, so $S \subseteq W$.
 
     Finally, we show that every subspace of $V$ that contains $S$ also contains $\opspan(S)$. By definition, subspaces are closed under addition and scalar multiplication, which are exactly the operations that make up linear combinations. So, $\opspan(S)$ must also be in that subspace, as it is exactly the linear combinations of $S$.
+\end{pf}
+
+\subsection{Linear independence and bases}
+\lecdate{Lec 7 Tuesday 2026-09-29}
+
+\begin{defn}
+    A set $S \subseteq V$ is \textbf{linearly dependent} if there exists $s_{1},\dots,s_{n} \in S$ and $c_{1},\dots,c_{s} \in F$, with not all $c_{i} = 0$ such that \[
+        0 = c_{1}s_{1} + \dots + c_{n}s_{n}.
+    \]
+    Such an expression is called a \textbf{linear relation}.
+\end{defn}
+\begin{remark}
+    If all $c_{i} = 0$, then it is called the trivial linear relation.
+\end{remark}
+\begin{eg}
+    $0 = -2
+    \begin{psmallmatrix}
+        1 \\ 0 \\ 0
+    \end{psmallmatrix} + 1
+    \begin{psmallmatrix}
+        2 \\ 0 \\ 0
+    \end{psmallmatrix}$
+\end{eg}
+\begin{eg}
+    Any set that contains the $0$ vector is automatically linearly dependent.
+\end{eg}
+
+\begin{defn}
+    A set $S \subseteq V$ is \textbf{linearly independent} if it is not linearly dependent.
+\end{defn}
+\begin{eg}
+    The set $\left\{
+        \begin{pmatrix}
+            1 \\ 1 \\ 1
+        \end{pmatrix},
+        \begin{pmatrix}
+            0 \\ 1 \\ 1
+        \end{pmatrix},
+        \begin{pmatrix}
+            0 \\ 1 \\ -1
+    \end{pmatrix} \right\}$ is linearly independent over $\RR$. Since \[
+        c_{1}
+        \begin{pmatrix}
+            1 \\ 1 \\ 1
+        \end{pmatrix} +
+        c_{2}
+        \begin{pmatrix}
+            0 \\ 1 \\ 1
+        \end{pmatrix} +
+        c_{3}
+        \begin{pmatrix}
+            0 \\ 1 \\ -1
+        \end{pmatrix} =
+        \begin{pmatrix}
+            c_{1} \\ c_{1} + c_{2} + c_{3} \\ c_{1} + c_{2} - c_{3}
+        \end{pmatrix}.
+    \]
+    It is clear that the only way this is possible is $c_{1} = c_{2} = c_{3} = 0$.
+\end{eg}
+
+\begin{thm}
+    Let $S_{1} \subseteq S_{2} \subseteq V$. If $S_{1}$ is linearly dependent, then $S_{2}$ is also linearly dependent.
+\end{thm}
+\begin{pf}
+    Do as exercise, simple.
+\end{pf}
+\begin{cor}
+    Taking the contrapositive, if $S_{2}$ is linearly independent, then $S_{1}$ is also linear independent.
+\end{cor}
+
+\begin{thm}
+    Let $S \subseteq V$ be linear independent, and let $v \in V$ s.t. $v \not\in S$. Then $S \cup \{ v \}$ is linearly dependent if and only $v \in \opspan(S)$.
+\end{thm}
+\begin{pf}
+    see pdf. neat!
+\end{pf}
+\begin{remark}
+    ``not super deep, but points to the usefulness of span.''
+\end{remark}
+
+\subsection{The replacement theorem and dimension}
+\lecdate{Lec 8 Thursday 2026-10-01}
+
+\begin{thm}[Replacement theorem, also called the Steinitz exchange lemma]
+    Let $V$ be a vector space. give a spanning set $G \subset V$ with $n$ elements, and a linearly independent finite subset $L \subseteq V$ with $m$ elements. Then
+    \begin{enumerate}[label=(\roman*)]
+        \item $m \leq n$
+        \item $\exists H \subseteq G$ with $n -m$ elements, s.t. $\opspan(L \cup H)=\opspan(G)=V$.
+    \end{enumerate}
+\end{thm}
+\begin{remark}
+    Think of this as like tossing vectors from spanning set $G$ and replacing them with vectors from $L$. The new set is still spanning.
+\end{remark}
+\begin{pf}
+    see pdf. induction on $m$ to $n$!! cool!
+\end{pf}
+\begin{cor}
+    Let $V$ be a vector space with a finite basis. Then all bases of $V$ are finite, and all have the same cardinality.
+\end{cor}
+\begin{pf}
+    see pdf.
+\end{pf}
+
+\begin{remark}
+    this is really profound!
+\end{remark}
+\begin{defn}
+    A vector space $V$ is \textbf{finite-dimensional} if it has a finite basis $\beta$. If $|\beta| = n$, we say that V is \textbf{$n$-dimensional} or has \textbf{dimension $n$}. A vector space that is not finite-dimensional is \textbf{infinite-dimensional}.
+\end{defn}
+
+\lecdate{Lec 9 Tuesday 2026-10-06}
+
+\begin{ex}
+    Think of some vector spaces of dimension $0, 1, 3, 6, \infty$.
+    \begin{itemize}
+        \item[$0:$] $\{ 0 \}$, which is defined equal to $\opspan(\varnothing)$ by convention
+        \item[$1:$] any field $F$ over itself
+        \item[$3:$] any $F^3$ over $F$, $\CC \times \RR$ over $\RR$, $P_{2}(F)$
+        \item[$6:$] $\CC^3$ over $\RR$, $M_{2 \times 3}(F)$
+        \item[$\infty:$] $\mathcal{F}(\RR, \RR)$, the vector space of continuous functions $\mathcal{C}(\RR, \RR)$, $\RR$ over $\QQ$
+    \end{itemize}
+    $\RR$ over $\QQ$ required the axiom of choice! more interestingly, the existence of a Hamel basis (spans using finite linear combinations) for any vector space is equivalent to the axiom of choice!
+\end{ex}
+\begin{ex}
+    Prove that $\opspan(\opspan(S)) = \opspan(S)$ for any subset $S$ of a vector space.
+\end{ex}
+\begin{pf}
+    Let the subspace $W = \opspan(S)$. Since subspaces are closed under addition and scalar multiplication, linear combinations of elements in $W$ are also in $W$, so $\opspan(W) = W$. Thus $\opspan(\opspan(S)) = \opspan(S)$.
+\end{pf}
+
+\begin{cor}\label{cor:replacement-theorem}
+    Let $V$ be a vector space of dimension $n$.
+    \begin{enumerate}
+        \item[(a)] Any finite generating (i.e. spanning) set for $V$ contains at least $n$ vectors, and any generating set that contains $n$ vectors is a basis.
+        \item[(b)] Any linearly independent set that contains exactly $n$ vectors is a basis for $V$.
+        \item[(c)] If $L \subseteq V$ is a linearly independent set, then there is a basis $\beta$ for $V$ such that $L \subseteq \beta$. In other words, every linearly independent subset of $V$ can be extended into a basis.
+    \end{enumerate}
+\end{cor}
+\begin{ex}
+    prove this!
+\end{ex}
+\begin{remark}
+    think of that cool venn diagram of linearly independent sets and spanning sets she drew... ill remake this and put it in here later
+
+    Bases have exactly $n$ vectors because by definition they are both linearly independent (at most $n$ vectors), and spanning (at least $n$ vectors).in
+\end{remark}
+
+\begin{thm}
+    Let $V$ be a finite-dimensional vector space and let $W$ be a subspace of $V$. Then, $W$ is finite-dimensional and $\dim(W) \leq \dim(V)$. Moreover, if $\dim(W) = \dim(V)$, then $W = V$.
+\end{thm}
+\begin{pf}
+    See pdf.
+\end{pf}
+\begin{cor}
+    If $W$ is a subspace of $V$, and $\beta_{W}$ is a basis of $W$, then there exists a basis $\beta_{V}$ of $V$ such that $\beta_{W} \subseteq \beta_{V}$. In other words, any basis of $W$ can be extended into a basis of $V$.
+\end{cor}
+\begin{pf}
+    Since $\beta_{W}$ is linearly independent by definition, it can be extended into a basis of $V$. This follows from part (c) of Corollary \ref{cor:replacement-theorem}, which in turn follows from the second part of the replacement theorem.
+\end{pf}
+
+\lecdate{Lec 10 Thursday 2026-10-08}
+We will now show that every vector space, even infinite-dimensional ones, have vector spaces.
+
+\begin{defn}
+    Let $\mathcal{F}$ be a family of sets. A member $M$ of $\mathcal{F}$ is called \textit{maximal} (with respect to inclusion) if $M$ is contained in no member of $\mathcal{F}$ other than $M$ itself.
+\end{defn}
+\begin{eg}
+    $S$ is a set, and $\mathcal{F}$ is the family consisting of all subsets of $S$. Then $S$ is maximal in $\mathcal{F}$.
+\end{eg}
+
+\begin{defn}
+    A collection $\mathcal{C}$ of sets such that for any $A, B \in \mathcal{C}$ either $A \subseteq B$ or $B \subseteq A$ is called a \textit{chain}.
+\end{defn}
+\begin{eg}
+    Let $A_{n} = \{ 1, \dots, n \}$. Then the collection $\{ A_{n} \}_{n \in \NN}$ is a chain.
+\end{eg}
+
+\begin{prop}[Hausdorff maximiality principle]
+    Let $\mathcal{F}$ be a family of sets. If, for each chain $\mathcal{C} \subseteq \mathcal{F}$, there exists a member that contains all elements of $\mathcal{C}$, then $\mathcal{F}$ contains a maximal member.
+\end{prop}
+\begin{remark}
+    This is equivalent to the axiom of choice, but the proof that it is is beyond the scope of this class.
+\end{remark}
+
+\begin{defn}
+    Let $B \subseteq V$ be a subset of a vector space. Then $B$ is \textit{maximal linearly independent} if
+    \begin{itemize}
+        \item $B$ is linearly independent, and
+        \item the only linearly independent subset of $V$ that contains $B$ is $B$ itself.
+    \end{itemize}
+\end{defn}
+
+\begin{thm}
+    If $\beta$ is a maximal linearly independent subset of $V$, then $\beta$ is a basis of $V$.
+\end{thm}
+\begin{pf}
+    It suffices to prove that $\opspan(\beta) = V$. Since one inclusion is automatic, it suffices to show that $V \subseteq \opspan(\beta)$.
+
+    Suppose the opposite for the sake of contradiction. Then $\exists v \in V$ s.t. $v \neq \opspan(\beta)$. But then $\beta \cup \{ v \}$ is linearly independent, contradicting the maximally of $\beta$. So $V \subseteq \opspan(\beta)$ and $\beta$ is a basis.
+\end{pf}
+
+\begin{thm}
+    Let $S \subseteq V$ be linearly independent. Then there exists a maximal linearly independent of $V$.
+\end{thm}
+\begin{pf}
+    Let $\mathcal{F}$ denote the family of linearly independent subsets of $V$. We want to show that $\mathcal{F}$ has a maximal element.
+
+    We will show this by showing that for every chain $\mathcal{C}$ in $\mathcal{F}$, there exists an element $U$ of $\mathcal{F}$ containing every element of every set in $\mathcal{C}$. Given such a chain $\mathcal{C}$, let \[
+        U = \bigcup_{A \in \mathcal{C}}A.
+    \]
+    It suffices to prove that $U$ is linearly independent.
+
+    Let $u_{1},\dots, u_{k} \in U$. Then for each $i$ there exists $A_{i}$ such that $u_{i} \in A_{i}$. But since $\mathcal{C}$ is a chain, one of these sets, $A_{k}$, contains all the others, so $u_{i} \in A_{k}$ for $1 \leq i \leq k$. Since $A_{k}$ is linearly independent, th only linear relation between $u_{1}, \dots, u_{k}$ is the trivial one. Since $u_{1}, \dots, u_{k}$ were arbitrary, $U$ is linearly independent.
+
+    By the Hausdorff maximally principle, $\mathcal{F}$ has a maximal element, so $V$ has a maximal linearly independent subset.
+\end{pf}
+\begin{cor}
+    Every vector space has a basis.
+\end{cor}
+
+\newpage
+\section{Linear transformations}
+\subsection{Linear transformations and their properties}
+\lecdate{Lec 11 Tuesday 2026-10-13}
+
+\begin{defn}
+    Let $V, W$ be vector spaces over $F$. A \textbf{linear transformation} $T$ from $V \to W$ is a function $T \colon V \to W$ such that $\forall x, y \in V$ and $\forall c \in F$, \[
+        T(x+y) = T(x) + T(y) \quad T(cx) = cT(x).
+    \]
+    We say that $T$ is \textbf{linear}.
+\end{defn}
+\begin{remark}
+    To prove linearity, you can combine both additive and scalar multiplicative properties in one! $T(cx + y) = cT(x) + T(y)$.
+\end{remark}
+Some very basic properties follow directly from the definition:
+\begin{itemize}
+    \item $T(0) = 0$
+    \item $T$ is linear iff $T(c_{1}x_{1} + \dots + c_{n}x_n) = c_{1}T(x_{1}) + \dots + c_{n}T(x_{n})$.
+\end{itemize}
+\begin{ex}
+    Prove these.
+\end{ex}
+\begin{eg}
+    $R_{y} \colon \RR \to \RR$ given by $R_{y}(a,b) = (-a,b)$.
+\end{eg}
+\begin{noneg}
+    $f \colon \RR^{4} \to \RR^{2}$ given by $f
+    \begin{pmatrix}
+        a \\ b \\ c \\ d
+    \end{pmatrix} =
+    \begin{pmatrix}
+        a & b \\ c & d
+    \end{pmatrix}$.
+\end{noneg}
+
+\begin{defn}
+    Let $V, W$ be vector spaces and $T \colon V \to W$ be linear. Then the \textbf{kernel} of $T$ is \[
+        \ker(T) = \{ v \in V \mid T(v) = 0 \},
+    \]
+    and the \textbf{image} of $T$ is
+    \[
+        \im(T) = \{ T(v) \mid v \in V \}.
+    \]
+\end{defn}
+\begin{thm}
+    Let $T \colon V \to W$. Then $\ker(T)$ and $\im(T)$ are subspaces of $V$ and $W$ respectively.
+\end{thm}
+\begin{pf}
+    Exercise.
+\end{pf}
+
+\begin{thm}
+    Lrt $T \colon V \to W$ be linear and let $\beta$ be a basis for $V$, then $T(\beta)$ spans $\im(T)$.
+\end{thm}
+\begin{pf}
+    Exercise.
+\end{pf}
+\begin{remark}
+    This theorem still holds if $\beta$ is only spanning.
+\end{remark}
+
+\begin{defn}
+    Let $V, W$ be vector spaces and $T \colon V \to W$ be linear. Then the \textbf{nullity} of $T$ is \[
+        \opnull(T) = \dim(\ker(T))
+    \]
+    and the \textbf{rank} of $T$ is \[
+        \rank(T) = \dim(\im(T)).
+    \]
+\end{defn}
+\begin{thm}[Rank-Nullity theorem / Dimension theorem]\label{thm:RNT}
+    Let $V, W$ be vector spaces and $T \colon V \to W$ be linear, with $V$ finite-dimensional. \[
+        \dim(V) = \rank(T) + \opnull(T)
+    \]
+\end{thm}
+\begin{pf}
+    i dont wanna write this out lmao
+\end{pf}
+\begin{remark}
+    ``I think this is where algebra begins.''
+\end{remark}
+
+\begin{thm}
+    Let $V, W$ be vector spaces and $T \colon V  \to W$ be linear. Then $T$ is injective if and only if $\ker(T) = \{ 0 \}$.
+\end{thm}
+\begin{pf}
+    ($\implies$) Assume $T$ is injective and let $x \in \ker(T)$. Then $T(x) = T(0) = 0$, and by injectivity, $x = 0$, so $\ker(T) = \{ 0 \}$.
+
+    ($\impliedby$) Assume $\ker(T) = \{ 0 \}$ and let $x, y \in V$ such that $T(x) = T(y)$. Then $T(x - y) = T(x) - T(y) = 0 \implies x - y \in \ker(T)$. Since $\ker(T) = \{ 0 \}$, we have $x - y = 0$, thus $x = y$.
+\end{pf}
+
+\lecdate{Lec 12 Thursday 2026-10-15}
+
+\begin{cor}\label{cor:cor-of-RNT}
+    Let $V, W$ be finite-dimensional and of equal dimension, Then the following statements are equivalent for a linear transformation $T \colon V \to W$:
+    \begin{itemize}
+        \item $T$ is surjective.
+        \item $T$ is injective.
+        \item $\rank(T) = \dim(V)$.
+    \end{itemize}
+\end{cor}
+\begin{pf}
+    These follow nicely from the RNT! Also, note that the pigeonhole principle applies here on the bases of $V$ and $W$.
+\end{pf}
+
+\begin{thm}
+    Let $V, W$ be vector spaces over $F$, and $\{ v_{i} \}$ be a basis of $V$. Then, for $w_{i} \in W$ there exists a unique $T \colon V  \to W$ such that $T(v_{i}) = w_{i}$, i.e. linear transformations are uniquely specified by what they do to a basis.
+\end{thm}
+\begin{pf}
+    Exercise.
+\end{pf}
+
+\begin{cor}
+    If $\beta$ is a finite basis of $V$ and $T, U \colon V \to W$ are linear such that $T(v) = U(v)$ for all $v \in \beta$, then $T = U$.
+\end{cor}
+
+\subsection{Coordinates and matrices}
+\lecdate{Lec 12 Thursday 2026-10-15}
+
+\textbf{FOR THE ENTIRETY OF THIS SECTION, ALL VECTOR SPACES ARE FINITE-DIMENSIONAL UNLESS OTHERWISE SPECIFIED.}
+
+\begin{defn}
+    An ordered basis of $V$ is a basis of $V$ endowed with a specific order, i.e. it is an $n$-tuple.
+\end{defn}
+
+\begin{remark}
+    ``The goal is to make you think that life is full of equivalence relations.''
+\end{remark}
+
+\begin{defn}
+    $\st = \left\{
+        \begin{pmatrix}
+            1 \\ 0 \\ \vdots \\ 0
+        \end{pmatrix},
+        \begin{pmatrix}
+            0 \\ 1 \\ \vdots \\ 0
+        \end{pmatrix}, \dots ,
+        \begin{pmatrix}
+            0 \\ 0 \\ \vdots \\ 1
+    \end{pmatrix} \right\}$ is the \textbf{standard ordered basis} of $F^{n}$. We rename these vectors so $\st = \{ e_{1}, e_{2}, \dots, e_{n} \}$.
+\end{defn}
+\begin{defn}
+    The ``standard'' ordered basis of $P_{n}(F)$ is $\{ 1, x, x^{2}, \dots, x^{n} \}$.
+\end{defn}
+
+\begin{defn}
+    Let $\beta = \{ v_{1}, \dots, v_{n} \}$ be an ordered basis of $V$. For $x \in V$, let $c_{1}, \dots , c_{n}$ be the unique scalars such that $x = c_{1}v_{1} + \dots + c_{n}v_{n}$. The \textbf{coordinate vector} of $x$ with respect to $\beta$ is \[
+        [x]_{\beta} =
+        \begin{pmatrix}
+            c_{1} \\ \vdots \\ c_{n}
+        \end{pmatrix} = (c_{1}, \dots, c_{n}).
+    \]
+\end{defn}
+
+\lecdate{Lec 13 Tuesday 2026-10-20}
+\begin{thm}[The coordinate map is linear and bijective]
+    Let $V$ be an $n$-dimensional vector space over $F$ and $ \beta = \{ v_{1}, \dots , v_{n} \}$ an ordered basis. Then the function $[\cdot]_{\beta} \colon V \to F^{n}$ sending $v = a_{1}v_{1} + \dots + a_{n}v_{n}$ to \[
+        [v]_{\beta} =
+        \begin{pmatrix}
+            a_{1} \\ \vdots \\ a_{n}
+        \end{pmatrix}
+    \]
+    is linear and bijective.
+\end{thm}
+\begin{pf}
+    proved in homework 7.
+\end{pf}
+
+\begin{defn}
+    Let $V, W$ be finite-dimensional. Let $\beta = \{ v_{1}, \dots , v_{n} \}$ be an ordered basis for $V$ and $\gamma = \{ w_{1}, \dots, w_{n} \}$ be an ordered basis for $W$.
+
+    Let $T \colon V  \to W$ be linear. Then for each $1 \leq j \leq n$, there exist scalars $a_{ij} \in F$, $1 \leq i \leq m$, such that \[
+        T(v_{j}) = \sum_{i=1}^{m}a_{ij}w_{i}.
+    \]
+    We define the matrix $A_{ij} = a_{ij}$ to be the \textbf{matrix representation of $T$ in the ordered bases $\beta$ and $\gamma$}, and write $A = [T]_{\beta}^{\gamma}$.
+\end{defn}
+
+\begin{lm}
+    \[
+        [T]_{\beta}^{\gamma} =
+        \begin{bmatrix}
+            T(\beta_{1}) & \dots & T(\beta_{n})
+        \end{bmatrix}_{\gamma}
+    \]
+\end{lm}
+\begin{pf}
+    Exercise.
+\end{pf}
+\begin{eg}
+    Let $0 \colon V \to W$ be the zero linear transformation. Then if $\dim(V) = n$ and $\dim(W) = m$, for \underline{any} bases \[
+        [0]_{\beta}^\gamma = 0, \quad \text{the $m \times n$ zero matrix}.
+    \]
+\end{eg}
+\begin{eg}
+    Let $\id \colon V  \to V$ be the identity linear transformation. Then in \underline{any} basis \[
+        [\id]_{\beta} = I.
+    \]
+\end{eg}
+\begin{remark}
+    We notate $[\cdot]_{\beta} = [\cdot]_{\beta}^\beta$.
+\end{remark}
+
+\begin{thm}
+    Let $\beta, \gamma$ be bases for $V, W$ respectively. $[\cdot]_{\beta}^\gamma \colon \mathcal{L}(V,W) \to M_{m \times n}(F)$ is a linear transformation.
+\end{thm}
+\begin{pf}
+    Exercise, it's really not that hard :p.
+\end{pf}
+
+\begin{defn}
+    Let $A \in M_{m \times n}(F)$ and let $v \in F^{n}$. Write \[
+        A =
+        \begin{bmatrix}
+            c_{1} & \dots & c_{n}
+        \end{bmatrix}, \qquad v =
+        \begin{pmatrix}
+            a_{1} \\ \vdots \\ a_{n}.
+        \end{pmatrix}
+    \]
+    Then the vector $Av \in F^{m}$ is \[
+        Av = a_{1}c_{1} + \dots a_{n}c_{n}.
+    \]
+\end{defn}
+\begin{remark}
+    basically it works how you think it works lol, also you can think of it in terms of dot products for each entry
+\end{remark}
+\begin{remark}
+    $c_{j} = A(e_{j})$. It ``picks'' a column.
+\end{remark}
+
+\begin{thm}
+    The function $L_{A} \colon F^{n} \to F^{m}$, given by $L_{A}(v) = Av$, is linear.
+\end{thm}
+\begin{pf}
+    god im so bored of linearity proofs
+\end{pf}
+
+\lecdate{Lec 14 Thursday 2026-10-22}
+
+\begin{thm}\label{thm:coordinate-maps}
+    Let $T \colon V \to W$ be linear with $V,W$ finite-dimensional. Let $\beta = \{ v_{1}, \dots , v_{n} \}$ and $\gamma = \{ w_{1}, \dots, w_{m} \}$ be ordered bases. Then \[
+        [T]_{\beta}^\gamma [v]_{\beta} = [T(v)]_{\gamma}
+    \]
+\end{thm}
+\begin{pf}
+    exercise, mostly symbol manipulation.
+\end{pf}
+\begin{eg}
+    Transformation then applying coordinates is the same as applying coordinates then transformation. In terms of linear transformations, Theorem~\ref{thm:coordinate-maps} is equivalent to \[
+        L_{[T]_{\beta}^\gamma} \circ [\cdot]_{\beta} = [\cdot]_{\gamma} \circ T
+    \]
+    i.e. the following diagram commutes.
+    % https://q.uiver.app/#q=WzAsNCxbMCwwLCJWIl0sWzIsMCwiVyJdLFswLDIsIkZebiJdLFsyLDIsIkZebSJdLFswLDEsIlQiXSxbMSwzLCJbXFxjZG90XV9cXGdhbW1hIl0sWzAsMiwiW1xcY2RvdF1fXFxiZXRhIiwyXSxbMiwzLCJMX3tbVF1fe1xcYmV0YX1eXFxnYW1tYX0iLDJdXQ==
+    \[
+        \begin{tikzcd}
+            V && W \\
+            \\
+            {F^n} && {F^m}
+            \arrow["T", from=1-1, to=1-3]
+            \arrow["{[\cdot]_\beta}"', from=1-1, to=3-1]
+            \arrow["{[\cdot]_\gamma}", from=1-3, to=3-3]
+            \arrow["{L_{[T]_{\beta}^\gamma}}"', from=3-1, to=3-3]
+    \end{tikzcd}\]
+\end{eg}
+
+then we talk about matrix multiplication for a bit, you are familiar with matrix multiplication right? :p
+
+its not commutative!
+
+\begin{thm}
+    If $V, W, Z$ are finite-dimensional vector spaces with ordered bases $\beta, \gamma, \delta$ respectively. Let $T \colon V \to W$ and $U \colon W  \to Z$ both be linear. Then \[
+        [UT]_{\beta}^\delta = [U]_{\gamma}^\delta [T]_{\beta}^\gamma.
+    \]
+\end{thm}
+\begin{pf}
+    more symbol manipulation.
+\end{pf}
+
+\subsection{Invertibility and isomorphisms}
+\lecdate{Lec 15 Tuesday 2026-11-03}
+
+\begin{thm}
+    Let $V,W$ be finite-dimensional vector spaces over $F$ with ordered bases $\beta = \{ v_{1}, \dots, v_{n} \}$ and $\gamma = \{ w_{1}, \dots, w_{m} \}$. Then \[
+        [\cdot]_{\beta}^\gamma \colon \mathcal{L}(V,W) \to M_{m \times n}(F)
+    \]
+    is bijective.
+\end{thm}
+\begin{pf}
+    Exercise.
+\end{pf}
+
+\begin{defn}
+    A linear transformation $T \colon V \to W$ is \textbf{invertible} if there exists $S \colon W \to V$ s.t. \[
+        S \circ T = \id_{V} \qquad T \circ S = \id_{W}
+    \]
+    i.e. $T$ is bijective. $S$ is unique and we call it $T^{-1}$.
+\end{defn}
+\begin{cor}
+    Let $V, W$ be vector spaces over $F$, with $\dim(V) = \dim(W) < \infty$. Then for $T \colon V \to W$, the following statements are equivalent:
+    \begin{itemize}
+        \item $T$ is invertible
+        \item $\rank(T) = \dim(V)$
+        \item $\opnull(T) = 0$
+    \end{itemize}
+\end{cor}
+\begin{pf}
+    Follows from RNT! Note the similarity to Corollary~\ref{cor:cor-of-RNT}.
+\end{pf}
+
+\begin{thm}
+    Let $T \colon V  \to W$ be linear and invertible. Then $T^{-1}$ is linear and also invertible.
+\end{thm}
+\begin{pf}
+    easy.
+\end{pf}
+\begin{cor}\label{cor:inv-dim}
+    Let $T \colon V  \to W$ be linear and invertible. Then $\dim(V)$ is finite if and only if $\dim(W)$ is finite. In that case, $\dim(V) = \dim(W)$.
+\end{cor}
+\begin{pf}
+    Exercise for the reader to find the neat proof using RNT.
+\end{pf}
+
+\begin{defn}
+    Let $V, W$ be vector spaces. We say that $V$ is \textbf{isomorphic} to $W$ if there exists an invertible linear transformation $T \colon V  \to W$. We say that $V$ is an \textbf{isomorphism}, denoted by $V \cong W$.
+\end{defn}
+
+\begin{thm}
+    Let $V, W$ be finite-dimensional vector spaces over $F$. Then $V \cong W$ iff $\dim(V) = \dim(W)$!!!
+\end{thm}
+\begin{pf}
+    ($\implies$) Proved in Corollary~\ref{cor:inv-dim}.
+
+    ($\impliedby$) Assume $\dim(V) = \dim(W) = n$. Let $\beta = \{ v_{1}, \dots, v_{n} \}$ and $\gamma = \{ w_{1}, \dots, w_{n} \}$ be bases of $V, W$ respectively.
+
+    Then there exists a linear transformation $T$ such that $T(v_{i}) = w_i$. But then \[
+        \rank(T) = \dim(\opspan(T(\beta))) = \dim(\opspan(\gamma)) = \dim(W) = n.
+    \]
+    So $\rank(T) = n$, and $T$ is surjective. By RNT, \[
+        \opnull(T) = \dim(V) - n = 0,
+    \]
+    so $T$ is injective. Thus, $T$ is an isomorphism and $V \cong W$.
+\end{pf}
+\begin{remark}
+    ``This is in some sense the pinnacle of the abstract part of this class!'' mggoat
+\end{remark}
+\begin{cor}
+    Isomorphism is an equivalence relation.
+\end{cor}
+\begin{remark}
+    ``Algebra is about structures, equivalences, and invariants.'' Finding invariants is the hard part!
+\end{remark}
+\begin{cor}
+    Let $V$ be a finite-dimensional vector space over $F$. Then, $V \cong F^{n}$ iff $\dim(V) = n$. Furthermore, for any basis $\beta$ of $V$, $[\cdot]_{\beta} \colon V \to F^{n}$ provides the isomorphism.
+\end{cor}
+\begin{remark}
+    ``in the privacy in your own home you can think everything is $\RR^{3}$''
+\end{remark}
+
+\begin{defn}
+    Let $A \in M_{n \times n}(F)$ be a square matrix. We say that $A$ is \textbf{invertible} if there exists a $B \in M_{n \times n}(F)$ s.t. \[
+        AB = BA = I_{n}.
+    \]
+    If so, $B$ is unique and $B = A^{-1}$.
+\end{defn}
+\begin{eg}
+    Rotation matrices!
+\end{eg}
+
+\begin{thm}
+    Let $T \in \mathcal{L}(V,W)$ with $\dim(V) = \dim(W) = n$. Let $\beta, \gamma$ be ordered bases of $V, W$ respectively. Then $T$ is invertible iff $[T]_{\beta}^\gamma$ is invertible, with the matrix inverse being $[T^{-1}]_{\gamma}^\beta$.
+\end{thm}
+\begin{pf}
+    \[
+        [T]_{\beta}^\gamma [T^{-1}]_{\gamma}^\beta = [\id]_{\gamma}^{\gamma} = I_{n} = [\id]_{\beta}^{\beta} = [T^{-1}]_{\gamma}^\beta [T]_{\beta}^\gamma
+    \]
+    This goes both ways.
+\end{pf}
+
+\subsection{Change of basis and diagonalizability}
+\lecdate{Lec 16 Thursday 2026-11-05}
+
+\begin{defn}
+    Let $V$ be finite-dimensional, and let $\beta, \gamma$ be two ordered bases of $V$. Then the \textbf{change of basis}, or \textbf{change of coordinates}, matrix between $\beta$ and $\gamma$ is \[
+        Q = [\id_{V}]_{\gamma}^\beta.
+    \]
+\end{defn}
+\begin{thm}
+    Let $\beta, \gamma$ be two ordered bases of a finite-dimensional vector space $V$. Consider $\id \colon V  \to V$, and let $Q = [\id_{V}]_{\gamma}^\beta$. Then
+    \begin{enumerate}[label=(\roman*)]
+        \item $Q$ is invertible;
+        \item for any $v \in V$, $[v]_{\beta} = Q[v]_{\gamma}$.
+    \end{enumerate}
+\end{thm}
+\begin{pf}
+    \begin{enumerate}[label=(\roman*)]
+        \item Since $\id$ is invertible, $Q$ is invertible.
+        \item $[v]_{\beta} = [\id(v)]_{\beta} = [\id]_{\gamma}^\beta[v]_{\gamma} = Q[v]_{\gamma}$.
+    \end{enumerate}
+\end{pf}
+
+\begin{ex}
+    Show that \[
+        [\id]_{\beta}^\gamma = ([\id]_{\gamma}^\beta)^{-1}.
+    \]
+\end{ex}
+
+\lecdate{Lec 17 Tuesday 2026-11-10}
+\begin{thm}
+    Let $T  \colon V \to V$ be linear. Let $Q = [\id]_{\gamma}^\beta$ be the change of coordinate matrix from $\gamma$ to $\beta$. Then \[
+        [T]_{\gamma} = Q^{-1}[T]_{\beta}Q.
+    \]
+\end{thm}
+\begin{pf}
+    Exercise, use $T \circ \id = \id \circ T$!
+\end{pf}
+\begin{eg}
+    In summary, \[
+        [T]_{\gamma}^\gamma = [\id]_{\beta}^{\gamma}[T]_{\beta}^\beta[T]^{\beta}_\gamma.
+    \]
+\end{eg}
+\begin{cor}
+    Let $A \in M_{n \times n}(F)$, and let $\gamma$ be an ordered basis of $F^{n}$. Let $Q_{\gamma} = [\id]^{st}_\gamma$, then \[
+        [L_{A}]_{\gamma} = Q_{\gamma}^{-1}AQ_{\gamma}.
+    \]
+\end{cor}
+
+\begin{defn}
+    We say that two matrices $A, B \in M_{n \times n}(F)$ are \textbf{similar} if there exists a invertible $Q \in M_{n \times n}(F)$ such that \[
+        B = Q^{-1}AQ.
+    \]
+    Note that this definition is symmetric since $Q$ is invertible.
+\end{defn}
+\begin{eg}
+    Similarity is an equivalence relation. (it is also a conjugacy class if $A, B \in \GL_{n}(F)$!)
+
+    It is useful because it preserves lots of properties of a matrix, for example, order, $A \sim B \implies (A^{2} = I \iff B^{2} = I)$. It may be easier to work with a similar matrix than the original matrix.
+\end{eg}
+\begin{remark}
+    An equivalent definition for similarity is that they represent the same linear transformation on different bases.
+\end{remark}
+
+\begin{defn}
+    A matrix $A \in M_{n \times n}(F)$ is \textbf{diagonal} if $A_{ij} = 0$ for $i \neq j$.
+\end{defn}
+
+\begin{defn}
+    A matrix $A$ is \textbf{diagonalizable} if it is similar to a diagonal matrix $B$.
+\end{defn}
+\begin{eg}
+    $A =
+    \begin{pmatrix}
+        3 & 0 & 0 \\ 1 & 2 & 0 \\ 1 & 1 & 1
+    \end{pmatrix}$ is diagonalizable. \[
+        \begin{pmatrix}
+            3 & 0 & 0 \\ 1 & 2 & 0 \\ 1 & 1 & 1
+        \end{pmatrix} =
+        \begin{pmatrix}
+            1 & 0 & 0 \\ 1 & 1 & 0 \\ 1 & 1 & 1
+        \end{pmatrix}
+        \begin{pmatrix}
+            3 & 0 & 0 \\ 0 & 2 & 0 \\ 0 & 0 & 1
+        \end{pmatrix}
+        \begin{pmatrix}
+            1 & 0 & 0 \\ -1 & 1 & 0 \\ 0 & -1 & 1
+        \end{pmatrix}
+    \]
+\end{eg}
+
+\begin{defn}
+    Let $V$ be finite-dimensional. Let $T \colon V \to V$ be linear. Then $T$ is \textbf{diagonalizable} if there exists an ordered basis $\beta$ such that $[T]_{\beta}$ is diagonal.
+\end{defn}
+
+\subsection{Eigenvectors and eigenvalues}
+\lecdate{Lec 17 Tuesday 2026-11-10}
+
+\begin{defn}
+    Let $T \colon V \to V$ be linear. Let $v \in V$ with $v \neq 0$, and $\lambda \in F$ s.t. \[
+        T(v) = \lambda v.
+    \]
+    Then we call $v$ an \textbf{eigenvector}, and $\lambda$ is its corresponding \textbf{eigenvalue}.
+\end{defn}
+\begin{remark}
+    If $A \in M_{n \times n}$ is diagonal, \[
+        A =
+        \begin{pmatrix}
+            \lambda_1 & & \\
+            & \ddots & \\
+            & & \lambda_n
+        \end{pmatrix}
+    \]
+    then the standard basis vectors are eigenvectors of $A$, and $e_{i}$ has eigenvalues $\lambda_{i}$.
+\end{remark}
+
+\begin{thm}
+    Let $V$ be finite-dimensional and $T \colon V \to V$ be linear. Then $T$ is diagonalizable iff $V$ has an ordered basis $\beta = \{ v_{1}, \dots, v_{n} \}$ consisting of eigenvectors of $T$. We call such a $\beta$ an \textbf{eigenbasis}.
+\end{thm}
+\begin{pf}
+    ($\implies$) Assume that $T$ is diagonalizable. Then there exists $\beta = {v_{1}, \dots, v_{n}}$ s.t.
+    \[
+        [T]_{\beta} =
+        \begin{pmatrix}
+            \lambda_1 & & \\
+            & \ddots & \\
+            & & \lambda_n
+        \end{pmatrix}.
+    \]
+    But \[
+        [T]_{\beta} =
+        \begin{bmatrix}
+            T(v_{1}) & \dots & T(v_{n})
+        \end{bmatrix}_{\beta},
+    \]
+    so \[
+        T(v_{i}) = 0v_{1} + \dots + \lambda_{i}v_{i} + \dots + 0v_{n} = \lambda_{i}v_{i}.
+    \]
+
+    ($\impliedby$) Assume that there exists a basis $\beta = \{ v_{1}, \dots, v_{n} \}$ of eigenvectors. Then by the same argument \[
+        [T]_{\beta} =
+        \begin{pmatrix}
+            \lambda_1 & & \\
+            & \ddots & \\
+            & & \lambda_n
+        \end{pmatrix}.
+    \]
+\end{pf}
+
+\subsection{Dual spaces}
+\lecdate{Lec 18 Thursday 2026-11-12}
+
+\begin{remark}
+    ``abstract nonsense''
+\end{remark}
+
+\begin{defn}
+    Let $V$ be a vector space over $F$. The \textbf{dual space} of $V$ is the space $V^{*} = \mathcal{L}(V,F)$.
+\end{defn}
+
+\begin{thm}
+    Let $V$ be finite-dimensional. Then \[
+        V \cong V^{*}.
+    \]
+\end{thm}
+\begin{pf}
+    Let $\dim(V) = n$. Then $\mathcal{L}(V,F) \cong M_{1 \times n}(F) \cong V$, since they all have dimension $n$.
+\end{pf}
+
+\begin{defn}
+    Let $A \in M_{m \times n}(F)$. The \textbf{transpose} of $A$ denoted $A^{T}$ is the matrix $A^{T} \in M_{n \times m}$ s.t. \[
+        (A^{T})_{ij} = A_{ji}.
+    \]
+\end{defn}
+\begin{eg}
+    \[
+        \begin{pmatrix}
+            1 & 2 & 3 \\ 4 & 5 & 6
+        \end{pmatrix}^{T} =
+        \begin{pmatrix}
+            1 & 4 \\ 2 & 5 \\ 3 & 6
+        \end{pmatrix}.
+    \]
+\end{eg}
+
+\begin{thm}
+    Let $V$ and $W$ be finite-dimensional vector spaces. Let $T \colon V \to W$. Then $T^{*} \colon W^{*} \to V^{*}$ given by \[
+        T^{*}(f) = f \circ T
+    \]
+    is linear, and \[
+        [T^{*}]_{\gamma^{*}}^{\beta^{*}} = ([T]_{\beta}^\gamma)^{T}.
+    \]
+\end{thm}
+\begin{pf}
+    ??? ill learn this next semester maybe
+\end{pf}
+\begin{remark}
+    % https://q.uiver.app/#q=WzAsMyxbMCwwLCJWIl0sWzEsMCwiVyJdLFsyLDAsIkYiXSxbMCwxLCJUIl0sWzEsMiwiZiJdLFswLDIsImYgXFxjaXJjIFQiLDIseyJjdXJ2ZSI6Mn1dXQ==
+    \[
+        \begin{tikzcd}[cramped]
+            V & W & F
+            \arrow["T", from=1-1, to=1-2]
+            \arrow["{f \circ T}"', curve={height=18pt}, from=1-1, to=1-3]
+            \arrow["f", from=1-2, to=1-3]
+    \end{tikzcd}\]
+\end{remark}
+
+\newpage
+\section{Matrices and linear systems}
+\subsection{Elementary matrices, matrix inversion, and RREF}
+\lecdate{Lec 19 Tuesday 2026-11-17}
+\begin{defn}
+    An \textbf{elementary} matrix $E$ is one of the following three kinds of matrices.
+    \begin{enumerate}
+        \item $E$ is obtained from $I_{n}$ by swapping 2 rows. \[
+                E =
+                \begin{pmatrix}
+                    1 & 0 & 0 \\ 0 & 0 & 1 \\ 0 & 1 & 0
+                \end{pmatrix}
+            \]
+        \item $E$ is obtained from $I_{n}$ by multiplying one of the diagonal entries by a nonzero scalar $c$.
+            \[
+                E =
+                \begin{pmatrix}
+                    1 & 0 & 0 \\ 0 & 7 & 0 \\ 0 & 0 & 1
+                \end{pmatrix}
+            \]
+        \item $E$ is obtained from $I_{n}$ by adding a single off-diagonal entry, or equivalently, adding a scalar multiple of a row to another row.
+            \[
+                E =
+                \begin{pmatrix}
+                    1 & 0 & 3 \\ 0 & 1 & 0 \\ 0 & 0 & 1
+                \end{pmatrix}
+            \]
+    \end{enumerate}
+\end{defn}
+\begin{thm}
+    What is $EA$? Left multiplying $A$ by an elementary matrix does what you think they do. Type 1 swaps the corresponding rows of $A$. Type 2 multiplies the corresponding row of $A$ by the scalar. Type 3 adds the scalar multiple of the corresponding row to the other corresponding row.
+\end{thm}
+\begin{pf}
+    just try it lmao
+\end{pf}
+\begin{remark}
+    Elementary matrices are generators of $\GL_{n}(F)$!
+\end{remark}
+\begin{eg}
+    What about $AE$? It does the same thing but to the columns of $A$ instead of the rows of $A$.
+\end{eg}
+
+\begin{thm}
+    Let $E$ be an elementary matrix. Then $E$ is invertible and $E^{-1}$ is elementary of the same type.
+\end{thm}
+\begin{pf}
+    exercise
+\end{pf}
+
+\begin{defn}
+    A matrix $A \in M_{m \times n}(F)$ is in \textbf{row-reduced echelon form (RREF)} if:
+    \begin{itemize}
+        \item Every leading non-zero entry in a row is $1$.
+        \item Each leading $1$ has only $0$s above and below it, i.e. it is the only nonzero entry in its column, and it is to the right of any leading $1$ in the rows above it.
+        \item Every row of $0$s is at the bottom.
+    \end{itemize}
+\end{defn}
+
+\begin{thm}
+    Let $A \in M_{m \times n}(F)$. Then there exists a sequence of elementary $m \times m$ matrices $E_{1}, \dots, E_{r}$ such that $E_{r}\dots E_{1}A$ is in RREF.
+\end{thm}
+\begin{pf}
+    nice proof by induction of the columns of $A$, intuitive.
+\end{pf}
+\begin{remark}
+    RREF is an an equivalence relation. $\RREF(A)$ is also unique for a matrix $A$.
+\end{remark}
+
+\begin{thm}
+    The only invertible matrix in $M_{n \times n}(F)$ that is in RREF is $I_{n}$.
+\end{thm}
+\begin{pf}
+    exercise
+\end{pf}
+\begin{cor}
+    If $A$ is an invertible matrix, then there exists $E_{1}, \dots, E_{r}$ s.t. $E_{r}\dots E_{1}A = I$, i.e. $E_{r}\dots E_{1} = A ^{-1}$.
+\end{cor}
+\begin{cor}
+    Since elementary matrices are invertible and also elementary, $A = E_{1}^{-1} \dots E_{r}^{-1}$ which is still a product of elementary matrices.
+\end{cor}
+\begin{eg}
+    In practice, we don't write $E_{i}$ all out, we just record row operations when row reducing $A$. To compute $A^{-1}$, we just apply the same operations to $I$ simultaneously, which we can easily keep track of by augmenting $I$ to $A$. $[A | I]$ is called an \textbf{augmented matrix}.
+\end{eg}
+\begin{remark}
+    ``I'm a real row swap truther. swapping rows requires minimal arithmetic and thus less possibility of mistakes.''
+\end{remark}
+
+\subsection{Systems of linear equations}
+\lecdate{Lec 20 Thursday 2026-11-19}
+
+\begin{defn}
+    Let $A \in M_{m \times n}(F)$. Then $\im(A) = im(L_{A})$, $\ker(A) = \ker(L_{A})$, $\rank(A) = \rank(L_{A})$, $\opnull(A) = \opnull(L_{A})$, where $L_{A} \colon F^{n} \to F^{m}$ is given by $L_{A}(v) = Av$. In other words, we define these notation on a matrix to be the same as the linear transformation it induces.
+\end{defn}
+\begin{thm}
+    Let $V, W$ be finite-dimensional vector spaces. Let $T \colon V \to W$ be linear. Then \[
+        \rank(T) = \rank([T]_{\beta}^\gamma)
+    \]
+    for any bases $\beta$ and $\gamma$.
+\end{thm}
+\begin{pf}
+    Exercise.
+\end{pf}
+
+\begin{lm}
+    Let $P \in M_{n \times n}(F)$ be invertible, and let $v_{1}, \dots, v_{m} \in F^{n}$ and $a_{1}, \dots, a_{m} \in F$. Then \[
+        a_{1}v_{1} + \dots + a_{m}v_{m} = 0 \iff a_{1}Pv_{1} + \dots + a_{m}Pv_{m} = 0.
+    \]
+\end{lm}
+\begin{pf}
+    ($\implies$) Left multiply both sides by $P$.
+
+    ($\impliedby$) $P^{-1}$ exists. Left multiply both sides by $P^{-1}$.
+\end{pf}
+\begin{thm}
+    Let $A \in M_{m \times n}(F)$, $P \in M_{m \times m}(F)$, and $Q \in M_{n \times n}(F)$ with $P$ and $Q$ invertible. Then \[
+        \rank(A) = \rank(PA) = \rank(AQ) = \rank(PAQ).
+    \]
+\end{thm}
+\begin{pf}
+    Exercise.
+\end{pf}
+
+\begin{thm}
+    The rank of $A$ is equal to the number of linearly independent columns of $A$.
+\end{thm}
+\begin{pf}
+    Recall that $A =
+    \begin{bmatrix}
+        Ae_{1} & \dots & Ae_{n}
+    \end{bmatrix}$. Since $e_{1}, \dots, e_{n}$ is a basis,
+    \begin{align*}
+        \rank(A) &= \dim(\opspan\{ Ae_{1}, \dots, Ae_{n} \}) \\
+        &= \dim(\opspan(\text{columns of }A)) \\
+        &= \text{maximal number of linearly independent columns of }A.
+    \end{align*}
+\end{pf}
+
+\begin{thm}
+    The rank of $A$ is equal to the number of leading $1s$ in $\RREF(A)$, which is also equal to the number of nonzero rows in $\RREF(A)$.
+\end{thm}
+\begin{pf}
+    intuitive.
+\end{pf}
+\begin{cor}
+    The linear relation between the columns of $A$ are the same as the relations between the columns of $\RREF(A)$. Thus:
+    \begin{itemize}
+        \item $\im(A)$ is spanned by the columns of $A$ corresponding to leading $1$s in $\RREF(A)$.
+        \item $\im(A) = \im(L_{A}) = \opspan(\text{columns of }A)$.
+    \end{itemize}
+\end{cor}
+\begin{pf}
+    done in homework.
+\end{pf}
+
+\begin{defn}
+    A \textbf{system of linear equations} is a set of simultaneous linear equations. (duh)
+\end{defn}
+\begin{thm}
+    We can rewrite a system of linear equations as a matrix equation \[
+        Ax = b
+    \]
+    where $A$ contains the coefficients and $b$ are the constants on the right hand side of the equations.
+\end{thm}
+\begin{pf}
+    exercise.
+\end{pf}
+
+\begin{defn}
+    A system of linear equations is \textbf{homogenous} if its matrix representation is $Ax = 0$.
+\end{defn}
+\begin{thm}
+    The set of solutions to a homogenous system $Ax = 0$ is a subspace of $F^{n}$ with $n - \rank(A)$ dimensions.
+\end{thm}
+\begin{pf}
+    The set of solutions is exactly $\ker(A)$, which has $n - \rank(A)$ dimensions by RNT (\ref{thm:RNT}).
+\end{pf}
+
+\begin{thm}
+    The solutions to $\RREF(A)x = 0$ are the same as the solutions $Ax = 0$.
+\end{thm}
+\begin{pf}
+    Elementary matrices are invertible, so it follows from above.
+\end{pf}
+
+\begin{thm}
+    Let $Ax = b$ be a system of linear equations, with $A \in M_{m \times n}(F)$.
+    \begin{enumerate}
+        \item If $\rank(A) = m$ , then the system has a solution for any $b$.
+        \item Assume that $b$ is such that a solution exists. It is unique if and only if $\ker(L_{A}) = \{ 0 \}$.
+    \end{enumerate}
+\end{thm}
+\begin{pf}
+    \begin{enumerate}
+        \item $Ax = b$ has a solution if and only if $b \in \ker(A)$. If $\rank(A) = m$, then $im(L_{A}) = F^{m}$, so every $b \in F^{m}$ is in $im(L_{A})$.
+        \item Assume $Ax = b$. Consider that \[
+                A(x + v) = b \iff Av = 0.
+            \]
+            Since $\ker(L_{A}) = \{ 0 \}$, $v = 0$ and thus $x$ is the unique solution.
+    \end{enumerate}
+\end{pf}
+
+\subsection{Determinants}
+\lecdate{Lec 21 Tuesday 2026-11-24}
+
+\begin{defn}
+    The \textbf{determinant} of $
+    \begin{pmatrix}
+        a & b \\ c & d
+    \end{pmatrix}$ is $ad -bc$. We notate the determinant of a matrix $A$ as $\det(A)$ or $|A|$.
+\end{defn}
+\begin{eg}
+    The determinant of a matrix $A$ is equal to the $n$-volume of the image of the unit $n$-cube under $L_{A} \colon F^{n} \to F^{m}$, up to a sign change. This should provide you a good intuition moving forward.
+\end{eg}
+
+\begin{defn}
+    Let $A \in M_{n \times n}(F)$. The \textbf{minor} of $A_{ij}$ in $A$, denoted $\widetilde{A}_{ij}$, is the matrix obtained by removing the $i$th row and $j$th column of $A$.
+\end{defn}
+\begin{defn}\label{defn:determinant}
+    Let $A \in M_{n \times n}(F)$. Then
+    \begin{itemize}
+        \item if $n = 1$, $\det(A) = A = A_{11} \in F$;
+        \item if $n > 1$, \[
+                \det(A) = \sum_{j=1}^{n}(-1)^{j + 1}A_{1j}\det(\widetilde{A}_{1j})
+            \]
+    \end{itemize}
+\end{defn}
+\begin{eg}
+    i dont wanna write out an example, just look one up
+\end{eg}
+\begin{eg}
+    If $D$ is a diagonal matrix, then $\det(D) = \prod D_{ii}$.
+\end{eg}
+\begin{eg}
+    The determinant is not a linear transformation! $\det(I_{n} + I_{n}) = 2^{n} \neq 2 = \det(I_{n}) + \det(I_{n})$.
+\end{eg}
+
+\begin{thm}
+    However, the determinant is linear one row at a time. \[
+        \det
+        \begin{pmatrix}
+            r_{1} \\ \vdots \\ r_{k} + cr'_{k} \\ \vdots \\ r_{n}
+        \end{pmatrix} = \det
+        \begin{pmatrix}
+            r_{1} \\ \vdots \\ r_{k} \\ \vdots \\ r_{n}
+        \end{pmatrix} + c\det
+        \begin{pmatrix}
+            r_{1} \\ \vdots \\ r'_{k} \\ \vdots \\ r_{n}
+        \end{pmatrix}
+    \]
+\end{thm}
+\begin{pf}
+    lots of symbol manipulation.
+\end{pf}
+\begin{cor}
+    Type 2 elementary matrices have determinant $c$, the scalar that multiplied the modified row.
+\end{cor}
+\begin{cor}
+    If $A$ has a row of zeros, then $\det(A) = 0$.
+\end{cor}
+
+\begin{thm}
+    If $A'$ be obtained from $A$ by swapping two adjacent rows. Then $\det(A') = -\det(A)$.
+\end{thm}
+\begin{pf}
+    more symbol manipulation...
+\end{pf}
+\begin{cor}
+    If $A'$ be obtained from $A$ by swapping \underline{any} two rows. Then $\det(A') = -\det(A)$.
+\end{cor}
+\begin{pf}
+    The permutations have the same parity.
+\end{pf}
+\begin{cor}
+    Type 1 elementary matrices have determinant $-1$.
+\end{cor}
+\begin{cor}[Cofactor expansion]\label{cor:cofactor}
+    We can modify Definition~\ref{defn:determinant} to conclude that $\det(A)$ can be computed by the \textbf{cofactor expansion} along any row. \[
+        \det(A) = \sum_{j=1}^{n}(-1)^{i + j}A_{ij}\det(\widetilde{A}_{ij})
+    \]
+    We call $(-1)^{i + j}A_{ij}\det(\widetilde{A}_{ij})$ the \textbf{cofactor} of the minor $\widetilde{A}_{ij}$.
+\end{cor}
+\begin{eg}
+    This is very very useful! We can save a lot of computation by using a row with lots of zeros. Note the alternating signs, it can be useful to write \[
+        \begin{pmatrix}
+            + & - & + & - & + \\
+            - & + & - & + & - \\
+            + & - & + & - & + \\
+            - & + & - & + & - \\
+            + & - & + & - & +
+        \end{pmatrix}.
+    \]
+\end{eg}
+\begin{eg}
+    \begin{align*}
+        \begin{vmatrix}
+            2 & 4 & 6 & 1 & 2 \\
+            3 & 0 & 6 & 0 & 0 \\
+            0 & 0 & -1 & 0 & 0 \\
+            0 & 2 & 11 & 4 & 0 \\
+            1 & 0 & 1 & 0 & 1
+        \end{vmatrix} &= (-1)
+        \begin{vmatrix}
+            2 & 4 & 1 & 2 \\
+            3 & 0 & 0 & 0 \\
+            0 & 2 & 4 & 0 \\
+            1 & 0 & 0 & 1
+        \end{vmatrix} \\
+        &= (-1)(-3)
+        \begin{vmatrix}
+            4 & 1 & 2 \\
+            2 & 4 & 0 \\
+            0 & 0 & 1
+        \end{vmatrix} \\
+        &= (-1)(-3)(1)
+        \begin{vmatrix}
+            4 & 1 \\
+            2 & 4
+        \end{vmatrix} \\
+        &= (-1)(-3)(1)(14) = 42
+    \end{align*}
+\end{eg}
+\begin{eg}
+    \textbf{Lower-triangular} matrices (zeros above the diagonal) have determinant equal to the product of their diagonal entries. \[
+        \begin{vmatrix}
+            2 & 0 & 0 & 0 \\
+            3 & 6 & 0 & 0 \\
+            4 & -1 & -1 & 0 \\
+            0 & 2 & 11 & 10
+        \end{vmatrix} = (2)(6)(-1)(10) = -120
+    \]
+\end{eg}
+\begin{cor}
+    Type 3 elementary matrices have determinant 1.
+\end{cor}
+
+\lecdate{Lec 22 Thursday 2026-11-26}
+
+\begin{thm}
+    If $E$ is an elementary matrix, then $\det(EA) = \det(E)\det(A)$.
+\end{thm}
+\begin{pf}
+    If $E$ is of type 1, then $\det(E) = -1$ and $\det(EA) = - \det(A)$ by the row swap property.
+
+    If $E$ is of type 2, then $\det(E) = c$. By linearity of determinant on a single row, $\det(EA) = c \det(A)$.
+
+    If $E$ is of type 3, then $\det(E) = 1$. $\det(EA) = \det(A) +c \det(A') = \det(A)$, where $A'$ is obtained by replacing a row by a scalar multiple of another row, which makes its determinant $0$.
+\end{pf}
+
+\begin{thm}[Invertible matrix theorem]
+    $\det(A) = 0$ if and only if $A$ is not invertible.
+\end{thm}
+\begin{pf}
+    If $A$ is invertible, then $A = E_{1}\dots E_{r} I$, so \[
+        \det(A) = \left(\prod_{i=1}^{r}\det(E_{i})\right)\det(I)  \neq 0.
+    \]
+    If $A$ is not invertible, then $\rank(A) \leq n$, so $\RREF(A)$ has a row of zeros, thus $\det(\RREF(A)) = 0$. Since $\RREF(A) = E_{r}\dots E_{1}A$, so $A = E_1^{-1} \dots E_{r}^{-1} \RREF(A)$, so \[
+        \det(A) = \left(\prod_{i=1}^{r}E_{i}^{-1}\right)\RREF(A) = 0. \qedhere
+    \]
+\end{pf}
+
+\begin{thm}[Determinant is multiplicative]
+    $\det(AB) = \det(A)\det(B)$.
+\end{thm}
+\begin{pf}
+    Exercise.
+\end{pf}
+\begin{cor}
+    If $A$ is invertible, then $\det(A^{-1}) = \frac{1}{\det(A)}$.
+\end{cor}
+\begin{cor}[Products inside determinants commute]\label{cor:det-prod-comm}
+    $\det(AB) = \det(A)\det(B) = \det(B)\det(A) = \det(BA)$
+\end{cor}
+\begin{cor}
+    The determinant is invariant for similar matrices.
+\end{cor}
+\begin{pf}
+    Let $A = PBP^{-1}$.\[
+        \det(A) = \det(P)\det(B)\det(P^{-1}) = \det(P)\det(P^{-1})\det(B) = \det(PP^{-1}B) = \det(B).
+    \]
+\end{pf}
+\begin{remark}
+    whoaaa the determinant bypasses the noncommutativity of matrices...
+\end{remark}
+
+\begin{thm}
+    If $A \in M_{n \times n}(F)$ is diagonalizable, i.e. it has an eigenbasis, then \[
+        \det(A) = \prod_{i=1}^{n}\lambda_{i}.
+    \]
+\end{thm}
+\begin{pf}
+    Since $A$ is diagonalizable, it is similar to a diagonal matrix with its eigenvalues on the diagonal. Thus the theorem is proven using the fact that the determinant is invariant for similar matrices.
+\end{pf}
+
+\begin{thm}\label{thm:eigenvalues-solve-det}
+    Let $A \in M_{n \times n}(F)$. Then the scalar $\lambda$ is an eigenvalue of $A$ if and only if
+    \[
+        \det(A-\lambda I) = 0.
+    \]
+\end{thm}
+\begin{pf}
+    \begin{align*}
+        \lambda \text{ is an eigenvalue for }A &\iff \exists v \in F^{n} \text{ s.t. } Av = \lambda v \\
+        &\iff \exists v \neq 0 \text{ s.t. } Av - \lambda v = 0 \\
+        &\iff \exists v \neq 0 \text{ s.t. } (A - \lambda I)v = 0 \\
+        &\iff A - \lambda I \text{ is not invertible} \\
+        &\iff \det(A - \lambda I) = 0. \qedhere
+    \end{align*}
+\end{pf}
+
+\begin{thm}
+    $\det(A) = \det(A^{T})$.
+\end{thm}
+\begin{pf}
+    As proven in Homework 11, $\det(A) = 0  \iff \det(A^{T}) = 0$.
+
+    If $\det(A) \neq 0$, then $A$ is invertible, so $A = E_{1} \dots E_{r}$ is a product of elementary matrices. From the homework, $A^{T} = E_{1}^{T} \dots E_{r}^T$. So \[
+        \det(A^{T}) = \prod_{i=1}^{r}\det(E_{i}^T) = \prod_{i=1}^{r}\det(E_{i}) = \det(A). \qedhere
+    \]
+\end{pf}
+\begin{cor}
+    We can further generalize Corollary~\ref{cor:cofactor} to conclude that $\det(A)$ can be computed by also expanding along any column! \[
+        \det(A) = \sum_{i=1}^{n}(-1)^{i + j}A_{ij}\det(\widetilde{A}_{ij})
+    \]
+\end{cor}
+
+\subsection{The characteristic polynomial}
+\lecdate{Lec 23 Tuesday 2026-12-01}
+
+\begin{defn}
+    Let $A \in M_{n \times n}(F)$. The \textbf{characteristic polynomial} of $A$ is \[
+        p_{A}(t) = \det(A - tI).
+    \]
+    Let $V$ be finite-dimensional and $T \colon V  \to V$ be linear. The characteristic polynomial of $T$ is the characteristic polynomial of $[T]_{\beta}$ for any basis $\beta$ of $V$.
+\end{defn}
+\begin{ex}
+    Check that this does not depend on the choice of $\beta$. Consider that different $[T]_{\beta}$ are similar and the determinant is invariant under similarity.
+\end{ex}
+\begin{remark}
+    Another way of stating Theorem~\ref{thm:eigenvalues-solve-det} is that the eigenvalues of $A$ are exactly the roots of $p_{A}(t)$.
+\end{remark}
+
+\begin{thm}
+    Let $A \in M_{n \times n}(F)$. Then $p_{A}(t)$ is a polynomial of degree $n$.
+\end{thm}
+\begin{pf}
+    Proof is kinda long, basically induct on $n$ and use cofactor expansion.
+\end{pf}
+
+\begin{thm}
+    Let $p(t)$ be a polynomial of degree $n$. Then $\lambda$ is a root of $p(t)$ iff $p(t) = (t-\lambda)q(t)$ for some $q(t)$ of degree $n -1$. In particular, $p(t)$ has at most $n$ roots.
+\end{thm}
+\begin{pf}
+    Will be proved in 247, also this is the fundamental theorem of algebra.
+\end{pf}
+\begin{cor}
+    A matrix $A \in M_{n \times n}(F)$ has at most $n$ eigenvalues.
+\end{cor}
+\begin{remark}
+    In fact it has exactly $n$ complex eigenvalues counting multiplicity by FTA!
+\end{remark}
+
+\begin{defn}
+    The \textbf{algebraic multiplicity} of an eigenvalue $\lambda$ is the largest power $k$ s.t \[
+        p_{A}(t) = (t - \lambda)^{k}q(t)
+    \]
+    with $q(t)$ being a polynomial of degree $n - k$.
+\end{defn}
+
+\begin{thm}
+    Let $A \in M_{n \times n}(F)$ and let $\lambda$ be an eigenvalue of $A$. Then $v$ is an eigenvector with eigenvalue $\lambda$ if and only if $v \neq 0$, and $v \in \ker (A - \lambda I)$.
+\end{thm}
+\begin{pf}
+    Exercise.
+\end{pf}
+\begin{upshot}
+    To find the eigenvectors of $A$, first find the eigenvalues $\lambda$ using $\det(A - \lambda I) = 0$. then compute $\ker(A - \lambda I)$ for each $\lambda$.
+
+    You can usually eyeball the kernel, but if you are in doubt, you can always use that \[
+        \ker(\RREF(A)) = \ker(A).
+    \]
+
+    Then, if we have an eigenbasis, we can use it to diagonalize $A$ as, \[
+        (\text{eigenbasis})(\text{eigenvalues on the diagonal})(\text{eigenbasis})^{-1}.
+    \]
+\end{upshot}
+\begin{ex}
+    Practice computing eigenvalues and eigenvectors!
+\end{ex}
+
+\begin{remark}
+    But what if we get eigenvectors from different eigenvalues that are not linearly independent? This is actually impossible.
+\end{remark}
+\begin{thm}
+    Let $V$ be a vector space over $F$ and $T \colon V \to V$ be linear, and $\lambda_{1}, \dots, \lambda_{k}$ be distinct eigenvalues of $T$. For each $i$, let $S _{i}$ be a finite set of eigenvectors of $T$ with eigenvalues $\lambda_{i}$. If each $S_{i}$ is linearly independent, then $\bigcup_{i=1}^k S_{i}$ also is.
+\end{thm}
+\begin{pf}
+    long proof, i don't wanna write it down. induction on $k$. $T - \lambda_{k} \id$ trick somewhere in there.
+\end{pf}
+\begin{cor}
+    Let $A \in M_{n \times n}(F)$. If $p_{A}(t)$ has $n$ distinct eigenvalues, then $A$ is diagonalizable. More generally, if $T \colon V \to V$ is linear and $\dim(V) = n$ has $n$ distinct eigenvalues, then $T$ is diagonalizable.
+\end{cor}
+\begin{note}
+    This is a sufficient but \textit{not necessary} condition for $T$ to be diagonalizable.
+\end{note}
+\begin{pf}
+    For each $\lambda_{i}$, there exists a nonzero vector $v_{i}  \in\ker(A - \lambda_{i} I)$. Let $S_{i} = \{ v_{i} \}$ and apply the previous theorem. Clearly each $S_{i}$ is linearly independent, so $\bigcup S_{i} = \{ v_{1}, \dots, v_{n} \}$ is linearly independent, hence it is an eigenbasis, thus $T$ is diagonalizable.
+\end{pf}
+
+\begin{ex}
+    Consider $A =
+    \begin{pmatrix}
+        0 & -1 \\ 1 & 0
+    \end{pmatrix}$. We have $p_{A}(t) = \det
+    \begin{pmatrix}
+        -t & -1 \\ 1 & -t
+    \end{pmatrix} = t^{2} + 1$.
+
+    Note that $p_{A}(t)$ has roots in $\CC, \FF_{2}, \FF_{5}, \dots$, but it \textit{does not} have roots in $\RR, \QQ, \FF_{3}, \dots$!
+\end{ex}
+\begin{defn}
+    We say that a polynomial $p(t) \in P(F)$ of degree $n$ \textbf{splits} over $F$ if $p(t)$ has $n$ roots in $F$ including multiplicity, i.e. if it can be completely factored into linear factors as \[
+        p(t) = c\prod_{i=1}^{n}(t - \lambda_{i}).
+    \]
+    Note that $\lambda_{i}$ need not be distinct.
+\end{defn}
+\begin{eg}
+    $x^{2} + 1$ does not split over $\RR$.
+\end{eg}
+
+\begin{lm}
+    The characteristic polynomial is invariant for similar matrices.
+\end{lm}
+\begin{pf}
+    Let $A = PDP^{-1}$.
+    \begin{align*}
+        p_{A}(t) &= \det(A - tI) \\
+        &= \det(PDP^{-1} - tI) \\
+        &= \det(PDP^{-1} - PtIP^{-1}) & (tI \text{ commutes with everything}) \\
+        &= \det(P(D - tI)P^{-1}) \\
+        &= \det(D - tI) & (\text{Corollary~\ref{cor:det-prod-comm}})\\
+        &= p_{D}(t)
+    \end{align*}
+    Note that this does not imply that the characteristic polynomial is a complete invariant. Two different conjugacy classes may have the same characteristic polynomial.
+\end{pf}
+\begin{remark}
+    Actually, $\{ tI \mid t \in F \}$ is precisely the center of $\GL_{n}(F)$!
+\end{remark}
+\begin{thm}
+    If $A \in M_{n \times n}(F)$ is diagonalizable, then $P_{A}(t)$ splits over $F$.
+\end{thm}
+\begin{pf}
+    Assume $A = PDP^{-1}$ with $D$ being a diagonal matrix with $\lambda_{i}$ as entries. Then \[
+        p_{A}(t) = p_{D}(t) = \prod_{i=1}^{n}(\lambda_{i} - t). \qedhere
+    \]
+\end{pf}
+\begin{q}
+    What about the converse?
+\end{q}
+\begin{sln}
+    No, consider the shear matrix $A =
+    \begin{pmatrix}
+        1 & 1 \\ 0 & 1
+    \end{pmatrix}.$ $p_{A}(t) = (1 - t)^{2}$ splits over $\RR$, but there is only one linearly independent eigenvector $(1, 0)$.
+\end{sln}
+
+\subsection{Eigenspaces}
+\lecdate{Lec 24 Thursday 2026-12-03}
+
+\begin{defn}
+    Let $\lambda \in F$ be an eigenvalue of $T$. The subset $E_{\lambda} \subseteq V$ defined by \[
+        E_{\lambda} = \{ v \in V \mid Tv = \lambda v \}
+    \]
+    i.e. the space spanned by the eigenvectors associated with $\lambda$, is the \textbf{eigenspace} associated to $T$ and $\lambda$.
+\end{defn}
+\begin{ex}
+    Check that $E_\lambda$ is a subspace of $F^{n}$.
+\end{ex}
+
+\begin{thm}
+    Let $T \colon V \to V$ be linear and $\gamma$ be an eigenvalue. Then $\dim(E_{\lambda}) \geq 1$.
+\end{thm}
+\begin{pf}
+    If $\lambda$ is an eigenvalue, then by definition there is a nonzero $v$ such that $Tv = \lambda v$, so $\dim(E_{\lambda}) \geq 1$.
+\end{pf}
+
+\begin{thm}
+    Let $T \colon V \to V$ be linear with $\dim(V) = n$, and let $\lambda$ be an eigenvalue of $T$ with algebraic multiplicity $k$. Then \[
+        1 \leq \dim(E_{\lambda}) \leq k.
+    \]
+\end{thm}
+\begin{pf}
+    Choose a basis $\{ v_{1}, \dots, v_{p} \}$ of $E_\lambda$ and extend it to a basis \[
+        \beta = \{ v_{1}, \dots, v_{p}, v_{p+1}, \dots, v_{n} \}
+    \]
+    of $V$. Let $A = [T]_{\beta}$. Then \[
+        A = \left(
+            \begin{array}{ccc|c}
+                \lambda & & 0 & \\
+                & \ddots & & B \\
+                0 & & \lambda & \\
+                \hline
+                & 0 & & C
+            \end{array}
+        \right)
+        \begin{array}{@{}l}
+            \vphantom{\lambda} \\
+        \smash{\Biggr\}}\ p \text{ rows}, \\ % tex-fmt: skip
+            \vphantom{\lambda} \\
+            \vphantom{C}
+        \end{array}
+    \]
+    with $B \in M_{p \times (n-p)}(F)$ and $C \in M_{(n-p) \times (n-p)}(F)$.
+
+    By computing the determinant along the first $p$ columns, \[
+        p_{A}(t) = \det(A - tI) = (\lambda - t)^{p}p_{C}(t).
+    \]
+    So $(\lambda - t)^{p}$ divides $p_{A}(t)$, and hence $p \leq k$.
+\end{pf}
+
+\begin{ex}
+    Compute $p_{A}(T)$ for \[
+        A =
+        \begin{pmatrix}
+            1 & 1 \\ 0 & 1
+        \end{pmatrix}
+    \]
+    and determine the dimensions of the eigenspaces.
+\end{ex}
+
+\begin{thm}[Characterization of diagonalizability]
+    Let $T \colon V  \to V$ be linear, with $\dim(V) = n$, such that $p_{T}(t)$ splits. Let $\lambda_{1}, \dots, \lambda_{k}$ be the distinct eigenvalues. Then $T$ is diagonalizable if and only if the algebraic multiplicity of $\lambda_{i}$ is equal to $\dim(E_{\lambda_{i}})$ for all $i$.
+
+    We call $\dim(E_{\lambda_{i}})$ the \textbf{geometric multiplicity} of $\lambda_{i}$. We typically say ``multiplicity'' alone to mean the algebraic multiplicity.
+
+    If $T$ is diagonalizable and $\beta_{i}$ is an ordered basis of $E_{\lambda_{i}}$, then $\bigcup_{i=1}^k \beta_{i}$ is an ordered basis of $V$ consisting of eigenvectors, i.e., an eigenbasis.
+\end{thm}
+\begin{pf}
+    For each $i$, let $m_{i}$ be the algebraic multiplicity of $\lambda_{i}$ and $d_{i} = \dim(E_{\lambda_{i}})$.
+
+    ($\implies$) Assume $T$ is diagonalizable. Let $\beta$ be an eigenbasis of $V$ consisting of eigenvectors, and for each $i$ let $\beta_{i} = \beta \cap E_{\lambda_{i}}$. Then $|\beta_{i}| \leq d_{i}$ because $\beta_{i}$ is linearly independent.
+
+    On the other hand, $d_{i} \leq m_{i}$ by the previous theorem. Finally, observe that $n = \sum_{i}|\beta_{i}|$, since each $v \in \beta$ is contained in exactly one $\beta_{i}$. So \[
+        n = \sum_{i}|\beta_{i}| \leq \sum_{i}d_{i} \leq \sum_{i}m_{i} = n
+    \]
+    It follows that $\sum_{i}(m_{i} - d_{i}) = 0$, and since $d_{i} \leq m_{i}$, we get $m_{i} = d_{i}$ for all $i$.
+
+    ($\impliedby$) Conversely, suppose $m_{i} = d_{i}$ for all $i$. For each $i$, let $\beta_{i}$ be a basis of $E_{\lambda_{i}}$, and let $\beta = \bigcup_{i=1}^{k} \beta_{i}$. Then $\beta$ is linearly independent. Since \[
+        \sum_{i}|\beta_{i}| = \sum_{i}d_{i} = \sum_{i}m_{i} = n,
+    \]
+    $\beta$ is an eigenbasis, and $T$ is diagonalizable.
 \end{pf}
 
 \end{document}

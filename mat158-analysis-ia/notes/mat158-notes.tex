@@ -1,0 +1,464 @@
+\documentclass[12pt]{article}
+\input{../../preamble.sty}
+
+\newcommand{\lecdate}[1]{ %originally -0.15in
+    \vspace{0in}
+    \begin{flushright}
+        #1
+    \end{flushright}
+    \vspace{0in}
+}
+
+\counterwithin{thm}{subsection}
+\counterwithin{equation}{subsection}
+
+\renewcommand{\thesection}{\Roman{section}}
+\counterwithout{subsection}{section}
+
+\begin{document}
+
+\tableofcontents
+
+\section*{Preface}
+\lecdate{Lec 1 Wednesday 2026-09-09}
+
+HW 10\%, for completion (drops wed $\to$ due next wed)
+
+quizzes 25\%
+
+midterm 25\%
+
+final 40\%
+
+\section{Basics}
+\subsection{Sets}
+\lecdate{Lec 1 Wednesday 2026-09-09}
+
+The following is transcluded directly from mat 240 notes as they are the exact same concepts
+
+\begin{defn}
+    A set is a collection of elements. An element $x$ is in the set $S$, we write $x \in S$. If the element $x$ is not in the set $S$, we write $x \not\in S$.
+\end{defn}
+
+\begin{eg}
+    Let $P = \{x : x \text{ is a prime number}\}$.
+\end{eg}
+\begin{defn}
+    Two sets $S$ and $T$ are equal if they contain the same elements. In that case we write $S = T$.
+\end{defn}
+
+A set can be defined either by listing the elements in the set, or by giving a characterization of these elements.
+\begin{gather*}
+    A = \set{x : x \text{ is a positive integer dividing }6} \\
+    A = \set{1, 2, 3, 6} = \set{2, 6, 1, 3}
+\end{gather*}
+
+\begin{defn}
+    If $S$ and $T$ are sets such that all elements of $S$ are contained in $T$, we say that $S$ is a subset of $T$ and write $S \subseteq T$. If $S$ is a subset of $T$ and is not equal to $T$, we say that $S$ is a proper subset of $T$ and write $S \subsetneq T$.
+\end{defn}
+
+\begin{defn}
+    The empty set is the set with no elements, denoted $\varnothing$.
+\end{defn}
+
+\begin{defn}
+    If $S$ and $T$ are sets, we have two operations
+    \begin{itemize}
+        \item $S \cup T = \set{x : x \in S \text{ or } T \text{ or both}}$ is called the union of $S$ and $T$.
+        \item $S \cap T = \set{x : x \in S \text{ and } T }$ is called the intersection of $S$ and $T$.
+    \end{itemize}
+\end{defn}
+\begin{eg}
+    Let $\mathbb{N} = {x \in \mathbb{Z} : x > 0} = \set{1, 2, 3, 4, \dots}$ be the set of natural numbers, and let $-\mathbb{N} = \set{x \in \mathbb{Z} : x < 0}$ be the set of negative integers. Then
+    - $\mathbb{N} \cup -\mathbb{N} = {x \in \mathbb{Z} : \not  x= 0}$.
+    - $\mathbb{N}\cap \mathbb{N} = \varnothing$
+\end{eg}
+
+\begin{defn}
+    Let $S_{1}, \dots, S_{k}$ sets. Then, \[
+        {}\bigcup^k_{i=1}S_{i} = \{ x: x \in S_{i} \text{ for at least one } 1 \leq i \leq k \}
+    \]
+    is the union of sets $S_{i}$. Likewise, \[
+        {}\bigcap^k_{i=1}S_{i} = \{ x: x \in S_{i}\ \forall\ 1 \leq i \leq k \}
+    \]
+    is the intersection of sets $S_{i}$.
+\end{defn}
+
+\begin{defn}
+    Let $S$ and $T$ be sets, The \textbf{Cartesian product} is defined by $S \times T = \{ (s,t): s \in S,\, t \in T\}$.
+\end{defn}
+
+\subsection{Functions}
+
+\begin{defn}
+    Let $S$ and $T$ be non-empty sets. A function $f$ from $S$ to $T$, denoted $f: S \to T$, is a rule assigning to each $x \in S$ an unique element $f(x) \in T$.
+\end{defn}
+In that case, we say that
+\begin{itemize}
+    \item $f(x)$ is the \textbf{image} of $x$ under $f$.
+    \item $x$ is the \textbf{preimage} of $f (x)$ under $f$.
+    \item $S$ is the \textbf{domain} of $f$.
+    \item $T$ is the \textbf{codomain} of $f$.
+    \item the \textbf{range} of f is the set ${f (x) : x \in S}$.
+    \item if $U \subseteq S$, then the image of $U$ is $f(U) = \{ f(x):x \in S \}$.
+    \item if $V \subseteq T$, then the preimage of $V$ is $f^{-1}(V) = \{ x: f(x) \in V \}$.
+\end{itemize}
+
+\begin{defn}
+    Two functions $f, g : S \to T$ are equal if $f (x) = g(x), \forall x \in S$.
+\end{defn}
+
+\begin{defn}
+    If every element in the range of $f$ has a unique preimage, we say $f$ is \textbf{injective}, or an \textbf{injection} (one-to-one).
+\end{defn}
+
+\begin{defn}
+    If every element in the codomain is in the range, we say $f$ is \textbf{surjective}, or a \textbf{surjection} (onto).
+\end{defn}
+
+\begin{defn}
+    If f is both injective and surjective, we say $f$ is \textbf{bijective}, or a \textbf{bijection}.
+\end{defn}
+\begin{eg}
+    Let $f: \mathbb{Z} \to \mathbb{N}$ be defined by $f(x) = |x| + 1$. Then $f$ is surjective but not injective.
+\end{eg}
+
+\begin{defn}
+    If $f: S \to T$ and $U \subseteq S$, then the restriction of $f$ to $U$, denoted $f\rvert_{U}$, is defined by $f\rvert_{U}(x) = f (x)$ for all $x \in U$.
+\end{defn}
+
+\begin{defn}
+    If $f: S \to T$ and $g : T \to U$ are functions, then the function which sends $x \in S$ to $g(f (x))$ is the composite $g \circ f : S \to U$, given $g \circ f (x) = g(f (x))$. Note even if $f, g : S \to S$, we don't necessarily have $f \circ g = g \circ f$.
+\end{defn}
+
+\begin{defn}
+    A function $f : S \to T$ is \textbf{invertible} if there exists a function $g : T \to S$ such that $g \circ f (x) = x, \forall x \in S$, and $f \circ g(y) = y, \forall y \in T$. If it exists, such a $g$ is the \textbf{inverse} of $f$ and is denoted $f^{-1}$.
+\end{defn}
+
+however this class also covered cardinality
+
+\begin{defn}
+    The sets $S$ and $T$ have the same \textbf{cardinality} $|S| = |T|$ if there exists a bijection $f: S \to T$.
+\end{defn}
+\begin{lm}
+    If $f: S \to T$ is bijective, then there exists a $g: T \to S$ such that $g$ is the inverse of $f$.
+\end{lm}
+\begin{pf}
+    Since $f$ is bijective, for all $t \in T$, there exists a unique $s \in S$ such that $f(s) = t$. Define $g(t) = s$. This function is well defined on all of $T$ since $f$ is injective.
+\end{pf}
+
+\subsection{Countable sets}
+\lecdate{Lec 2 Friday 2026-09-11}
+
+\begin{defn}
+    A \textbf{countable} set is a set whose elements can be completely enumerated with the natural numbers. An \textbf{uncountable} set is a set that is not countable. This is not very rigorous and we will revisit this more rigorously in Definition~\ref{defn:countability}.
+\end{defn}
+\begin{eg}
+    Some examples of countable sets.
+    \begin{itemize}
+        \item $\NN = \{ 1, 2, 3, \dots \}$
+        \item $\mathcal{E} = \{ 2, 4, 6, \dots \}$
+
+            Consider the function $f: \NN \to \mathcal{E}$ given by $f(n) = 2n$.
+        \item $\ZZ = \{ \dots, -3, -2, -1, 0, 1, 2, 3, \dots \}$
+
+            Consider the function $f: \NN \to \ZZ$ given by $f(n) = (-1)^{n}\lfloor\frac{n}{2}\rfloor$.
+    \end{itemize}
+\end{eg}
+\begin{ex}
+    Draw a diagram and show that these two functions are bijective.
+\end{ex}
+
+\begin{thm}
+    If $|S| = |T|$ and $|T| = |U|$, then $|S| = |U|$
+\end{thm}
+\begin{pf}
+    Simple proof, left as an exercise. Show that for bijections $f: S \to T$, $g: T \to U$, $h = f \circ g$ is a bijection $S \to U$.
+\end{pf}
+
+\begin{defn}[A better, more rigorous definition for countability]\label{defn:countability}
+    A set is \textbf{countable} if it is finite or has the same cardinality as $\NN$. A set is \textbf{uncountable} if it is not countable.
+\end{defn}
+
+\begin{thm}\label{thm:cuocs}
+    The union of a countable number of countable sets is countable.
+\end{thm}
+\begin{pf}
+    Let $\{ S_{1}, S_{2}, S_{3}, \dots\}$ be a collection of countable sets with $S_{i} = \{ a_{i1}, a_{i2}, a_{i3}, \dots \}$. Let $S = \bigcup S_{i}$. Then $S$ can be counted by diagonalization like so.
+    \begin{center}
+        \begin{tikzpicture}[scale=1.1, every node/.style={minimum size=0.8cm}]
+            % Row labels (Sets)
+            \node at (0, 0) {$S_1:$};
+            \node at (0,-1) {$S_2:$};
+            \node at (0,-2) {$S_3:$};
+            \node at (0,-3) {$S_4:$};
+            \node at (0,-4) {$\vdots$};
+
+            % Elements matrix
+            % Row 1
+            \node (a11) at (1, 0) {$a_{11}$};
+            \node (a12) at (2, 0) {$a_{12}$};
+            \node (a13) at (3, 0) {$a_{13}$};
+            \node (a14) at (4, 0) {$a_{14}$};
+            \node at (5, 0) {$\cdots$};
+
+            % Row 2
+            \node (a21) at (1,-1) {$a_{21}$};
+            \node (a22) at (2,-1) {$a_{22}$};
+            \node (a23) at (3,-1) {$a_{23}$};
+            \node (a24) at (4,-1) {$a_{24}$};
+            \node at (5,-1) {$\cdots$};
+
+            % Row 3
+            \node (a31) at (1,-2) {$a_{31}$};
+            \node (a32) at (2,-2) {$a_{32}$};
+            \node (a33) at (3,-2) {$a_{33}$};
+            \node (a34) at (4,-2) {$a_{34}$};
+            \node at (5,-2) {$\cdots$};
+
+            % Row 4
+            \node (a41) at (1,-3) {$a_{41}$};
+            \node (a42) at (2,-3) {$a_{42}$};
+            \node (a43) at (3,-3) {$a_{43}$};
+            \node (a44) at (4,-3) {$a_{44}$};
+            \node at (5,-3) {$\cdots$};
+
+            % Ellipses for rows
+            \node at (1,-4) {$\vdots$};
+            \node at (2,-4) {$\vdots$};
+            \node at (3,-4) {$\vdots$};
+            \node at (4,-4) {$\vdots$};
+            \node at (5,-4) {$\ddots$};
+
+            % Diagonal enumeration path (Cantor's snake)
+            \draw[->, thick, blue] (a11) -- (a12);
+            \draw[->, thick, blue] (a12) -- (a21);
+            \draw[->, thick, blue] (a21) -- (a31);
+            \draw[->, thick, blue] (a31) -- (a22);
+            \draw[->, thick, blue] (a22) -- (a13);
+            \draw[->, thick, blue] (a13) -- (a14);
+            \draw[->, thick, blue] (a14) -- (a23);
+            \draw[->, thick, blue] (a23) -- (a32);
+            \draw[->, thick, blue] (a32) -- (a41);
+        \end{tikzpicture}
+    \end{center}
+\end{pf}
+\begin{remark}
+    ``there are ways to formalize this but its annoying'' - prof
+\end{remark}
+\begin{remark}
+    ``when you are writing a proof use `enough' formality'' - prof. i guess this is formal enough???
+\end{remark}
+
+\lecdate{Lec 3 Monday 2026-09-14}
+
+\begin{defn}\label{defn:leq-cardinality}
+    If $S$ and $T$ are sets, $|S| \leq |T|$ if there exists a subset $T_{0} \subseteq T$ such that $|S| = |T_{0}|$. Or equivalently, if there exists $f: S \to T$ that is injective. We say that $S$ has cardinality smaller or equal to $T$.
+\end{defn}
+\begin{eg}
+    $f: \NN \to [0,1]$ given by $f(n) = \frac{1}{n}$ is injective. So $|\NN| \leq |[0,1]$.
+\end{eg}
+
+\begin{defn}
+    $|S| < |T|$ if $|S| \leq |T|$ and $|S| \neq |T|$. Or equivalently, there can never be a function from $S$ to $T$ that is surjective. (and therefore neither can a bijective function exist from $S$ to $T$)
+\end{defn}
+
+\begin{thm}
+    A subset of a countable set is countable.
+\end{thm}
+\begin{pf}
+    It is clear this is true for a finite set $S$. For a countably infinite set $S$, there exists a bijection $f: \NN \to S$. If $S_{0} \subseteq S$, then it corresponds to some elements on the enumeration of $S$. Since $S$ is countable, the subset $S_{0}$ can be ordered, and they can be enumerated by $g: \NN  \to S_{0}$.
+\end{pf}
+\begin{cor}\label{cor:injective-to-N}
+    If $S$ is any set and there exists an injective $f: S  \to \NN$, then $S$ is countable. This follows from the equivalent condition for Definition~\ref{defn:leq-cardinality}.
+\end{cor}
+
+\begin{thm}
+    The rational numbers $\QQ = \left\{ \frac{m}{n} \mid m,n \in \ZZ, n \neq 0 \right\}$ are countable.
+\end{thm}
+\begin{pf}
+    We will prove this by formalizing the diagonal counting method in Theorem~\ref{thm:cuocs}. Let $\QQ_{>0}$ be the positive rationals. Have $\alpha: \QQ_{>0} \to \mathbb{N}\times\mathbb{N}$ be given by $\alpha(\frac{m}{n}) = (p,q)$ where $\frac{m}{n} = \frac{p}{q}$ and $gcd(p,q) = 1$. This function is injective.
+
+    Construct $\beta: \mathbb{N} \times \mathbb{N} \to \mathbb{N}$ given by \[
+        \beta(i,j) = j + \text{number of points in lower diagonal}
+    \]
+    which is equal to $\beta(i,j) = j + \frac{(i+j-1)(i+j-2)}{2}$. This function is injective.
+
+    So, $\beta \circ \alpha: \QQ_{>0} \to \NN$ is injective. By Corollary~\ref{cor:injective-to-N}, $\QQ_{>0}$ is countable. The same argument holds for $\QQ_{<0}$. $\QQ = \QQ_{<0} \cup \{ 0 \} \cup \QQ_{>0}$, so $\QQ$ is countable by Theorem~\ref{thm:cuocs}.
+\end{pf}
+
+\subsection{Uncountable sets}
+\lecdate{Lec 4 Wednesday 2026-09-16}
+
+\begin{thm}[Cantor's diagonal argument]
+    The closed interval $[0,1]$ is NOT countable.
+\end{thm}
+\begin{pf}
+    Suppose $f: \NN \to [0,1]$.
+    \begin{align*}
+        f(1) = 0.a_{11}a_{12}a_{13}\dots \\
+        f(2) = 0.a_{21}a_{22}a_{23}\dots \\
+        f(3) = 0.a_{31}a_{32}a_{33}\dots
+    \end{align*}
+    Define ${}b = 0.b_{1}b_{2}b_{3}{}$ as follows.
+    \begin{equation*}
+        b_{j} =
+        \begin{cases}
+            3 \quad a_{jj} \neq 3 \\
+            4 \quad a_{jj} = 3
+        \end{cases}
+    \end{equation*}
+
+    But $b \neq f(k)$ for any $k$ since all the digits in $b$ are different at least somewhere with all the counted numbers. Thus, $b$ is NOT in the range. So, $f$ is NOT surjective, so it is NOT a bijection. $|\mathbb{N}| < |[0,1]|$.
+\end{pf}
+
+\begin{thm}
+    If $a,b$ are real number, then
+    \begin{equation*}
+        |[a,b]| = |[0,1]|
+    \end{equation*}
+\end{thm}
+\begin{pf}
+    Let $f: [0,1] \to [a,b]$ be given by $f(x) = a + (b-a)x$. $f$ is injective by the following.
+    \begin{align*}
+        f(x_{1}) &=  f(x_{2}) \\
+        \implies a+(b-a)x_{1} &= a+(b-a)x_{2} \\
+        \implies (b-a)x_{1}  &= (b-a)x_{2} \\
+        \implies  x_{1}  &= x_{2}
+    \end{align*}
+    $f$ is surjective (obvious). So $f$ is a bijection and $|[a,b]| = |[0,1]|$.
+\end{pf}
+
+\begin{thm}
+    $|[0,1]| = |(0,1]|$
+\end{thm}
+\begin{pf}
+    Define $f: [0,1] \to (0,1]$ as follows.
+    \begin{equation*}
+        f =
+        \begin{cases}
+            \frac{1}{n+1} & \frac{1}{n}, n \in \NN \\
+            1 & 0 \\
+            x & \text{otherwise}
+        \end{cases}
+    \end{equation*}
+    proof of bijection is left as an exercise to the reader
+\end{pf}
+
+\begin{thm}
+    Let $\mathbb{R}^+ = \{ x : x \geq 0 \}{}$. Then $|\mathbb{R}^+| = | [0,1]|$
+\end{thm}
+\begin{pf}
+    Let $S = [1,\infty]$ then $f: S \to (0,1]$ is a bijection given by $f(x) = \frac{1}{x}$.
+
+    $|S| = |\mathbb{R}^+|$ since there is a bijection $g: S \to \mathbb{R}^+$ given by $g(x) = x-1$. So,\[
+        |[0,1]| = |(0,1]| = |S| = |\mathbb{R}^+|
+    \]
+\end{pf}
+
+\begin{thm}[Cantor---Schröder---Bernstein theorem]
+    If $S$ and $T$ are sets such that $|S| \leq |T|$ and $|T| \leq |S|$, then $|S| = |T|$.
+\end{thm}
+\begin{pf}
+    check textbook or look it up
+\end{pf}
+
+\begin{thm}
+    $|\mathbb{R}| = |[0,1]|$
+\end{thm}
+\begin{pf}
+    $g:\mathbb{R}^- \to [0,1]$ is bijective. $f: \mathbb{R}^+ \to [3,4]$ is bijective. $H: \mathbb{R} \to [0,4]$ given by \[
+        H(x) =
+        \begin{cases}
+            f(x) & x \geq 0 \\
+            g(x) & x<0
+        \end{cases}
+    \]
+    So ${}|\mathbb{R}| \leq |[0,4]| \leq |\mathbb{R}|{}$. So $|\RR| = |[0,4]| = |[0,1]|$ by bijection $f(x) = 4x$.
+\end{pf}
+\begin{cor}
+    $\RR$ is uncountable.
+\end{cor}
+
+\subsection{Fields}
+\lecdate{Lec 5 Friday 2026-09-18}
+
+this section is transcluded from MAT240 notes since it is the exact same thing
+
+\begin{defn}
+    A \textbf{field} $F$ is a set with 2 operations, \textbf{note that these operations are closed}:
+    \begin{itemize}
+        \item ${}+: F\times F \to F{}$ (\textbf{sum})
+        \item ${}\cdot: F\times F \to F{}$ (\textbf{product})
+    \end{itemize}
+    that obeys the following axioms:
+    \begin{itemize}
+        \item[(F1)] ${}a+b=b+a{}$ and ${}a \cdot b = b \cdot a{}$ (\textbf{commutativity})
+        \item[(F2)] ${}(a+b)+c=a+(b+c){}$ and ${}(a \cdot b) \cdot c = a \cdot (b \cdot c){}$ (\textbf{associativity})
+        \item[(F3)] ${}\exists{}$ distinct elements ${}0,1 \in F{}$ s.t. ${}0 + a =a{}$ and ${}1 \cdot a = a{}$ for all ${}a\in F{}$. (\textbf{existence of identities})
+        \item[(F4)] ${}\forall a \in F{}$ and ${}\forall b \in F, b \neq 0{}$, there exists ${}c,d \in F{}$ s.t. ${}a+c=0{}$ and ${}b \cdot d = 1{}$. (\textbf{existence of inverses})
+        \item[(F5)] ${}\forall a,b,c \in F{}$, then ${}a \cdot (b + c) = a \cdot b + a\cdot c{}$. (\textbf{distributivity of ${}\cdot{}$ over ${}+{}$})
+    \end{itemize}
+\end{defn}
+
+\subsection{Induction}
+\lecdate{Lec 6 Monday 2026-09-21}
+
+\section{What is $\RR$?}
+
+\subsection{Dedekind cuts}
+
+\begin{defn}
+    A \textbf{Dedekind cut} is a subset $\alpha \subset \QQ$ s.t.
+    \begin{enumerate}
+        \item[(i)] $\alpha \neq \varnothing$, $\alpha \neq \QQ$.
+        \item[(ii)] If $x \in \alpha$ and $y < x$, then $y \in \alpha$.
+        \item[(iii)] $\alpha$ has no greatest element. If $x \in \alpha$, there exists a $y \in \alpha$ s.t. $y > x$. Equivalently, $\sup \alpha \not\in \alpha$.
+    \end{enumerate}
+\end{defn}
+\begin{remark}
+    $\alpha$ always has an upper bound, otherwise $\alpha = \QQ$, which violates condition (i).
+\end{remark}
+\begin{eg}
+    The following are Dedekind cuts.
+    \begin{itemize}
+        \item For $q \in \QQ$, $\{ x \mid x < \QQ \}$ is a Dedekind cut.
+        \item $\{ x \mid x < 0 \text{ or } x^{2} < 2 \}$ is a Dedekind cut.
+    \end{itemize}
+\end{eg}
+\begin{remark}
+    Every Dedekind cut is unique, find a proof of this somewhere m.
+\end{remark}
+\begin{remark}
+    $\RR$ can be thought of as set of all Dedekind cuts on $\QQ$. \[
+        \RR = \{ \alpha \subset \QQ \mid \alpha \text{ is a Dedekind cut} \}
+    \]
+\end{remark}
+
+\begin{defn}
+    $\alpha < \beta$ if $\alpha \subseteq \beta$ and $\alpha \neq \beta$.
+\end{defn}
+
+\begin{defn}
+    $\alpha + \beta = \{ z  \mid z = x + y,\ x \in \alpha,\ y \in \beta \}$
+\end{defn}
+\begin{ex}
+    Verify that $\alpha + \beta$ is a Dedekind cut, very tedious but should be intuitive.
+\end{ex}
+
+\begin{defn}
+    Let $\underline{0}$ be the Dedekind cut corresponding to $0$ be defined as \[
+        \underline{0} = \{ x \mid x < 0 \}.
+    \]
+\end{defn}
+
+\begin{defn}
+    Define the negative of a Dedekind cut $\alpha$ as \[
+        -\alpha = \{ x \mid \exists s \in \QQ,\ s > 0 \text{ s.t. } -x-s \in \alpha \}
+    \]
+\end{defn}
+
+\begin{defn}[Dedekind cuts have the least upper bound property]
+
+\end{defn} ybh nj
+\end{document}
